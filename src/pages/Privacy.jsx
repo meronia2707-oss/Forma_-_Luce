@@ -1,0 +1,101 @@
+import React from 'react';
+import Link from '../components/Link';
+
+export default function Privacy() {
+  return (
+    <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-12 pb-24">
+      
+      {/* Intestazione */}
+      <header className="border-b border-[#d9d7d2] pb-8">
+        <span className="text-xs font-semibold uppercase tracking-wider text-[#141414]/60 block mb-2">
+          Note legali &bull; Trattamento dati
+        </span>
+        <h1 data-split className="text-3xl sm:text-5xl font-semibold text-[#141414]">
+          Informativa sulla privacy
+        </h1>
+        <p className="text-xs sm:text-sm text-[#141414]/80 mt-3 leading-relaxed">
+          Informativa resa ai sensi dell'art. 13 del Regolamento UE 2016/679 (GDPR) per gli utenti che consultano il sito web Forma &amp; Luce.
+        </p>
+      </header>
+
+      <div className="space-y-8 text-xs sm:text-sm text-[#141414]/85 leading-relaxed">
+        
+        <section className="space-y-3">
+          <h2 className="text-base font-semibold text-[#141414]">
+            1. Titolare del trattamento
+          </h2>
+          <p>
+            Il titolare del trattamento dei dati è la ditta individuale <strong>Forma &amp; Luce di [NOME]</strong>, con sede operativa in [INDIRIZZO/SEDE], P.IVA [P.IVA].
+          </p>
+          <p>
+            Per qualsiasi chiarimento in merito al trattamento dei dati personali o per l'esercizio dei diritti previsti dal Regolamento, è possibile scrivere all'indirizzo email: <a href="mailto:[EMAIL]" className="underline font-medium text-[#141414]">[EMAIL]</a>.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-base font-semibold text-[#141414]">
+            2. Tipologia di dati trattati e finalità
+          </h2>
+          <p>
+            I dati personali raccolti attraverso questo sito web sono limitati a quelli forniti volontariamente dall'utente in fase di contatto (ad esempio: nome, numero di telefono, comune dell'immobile, indirizzo email ed eventuali dettagli relativi ai lavori richiesti).
+          </p>
+          <p>
+            I dati vengono trattati unicamente per le seguenti finalità:
+          </p>
+          <ul className="list-disc pl-5 space-y-1.5 text-xs text-[#141414]/80">
+            <li>Rispondere alle richieste di preventivo, informazione tecnica o sopralluogo inviate spontaneamente dall'utente.</li>
+            <li>Gestire le comunicazioni operative necessarie all'eventuale esecuzione delle opere concordate.</li>
+            <li>Adempiere agli obblighi di legge di natura fiscale e contabile.</li>
+          </ul>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-base font-semibold text-[#141414]">
+            3. Cookie e strumenti di tracciamento
+          </h2>
+          <p>
+            Questo sito web è progettato secondo principi di riservatezza e leggerezza:
+          </p>
+          <ul className="list-disc pl-5 space-y-1.5 text-xs text-[#141414]/80">
+            <li><strong>Zero cookie di profilazione o tracciamento pubblicitario</strong>: non utilizziamo pixel di terze parti (come Meta Pixel, Google Ads o simili).</li>
+            <li><strong>Nessun cookie analitico invasivo</strong>: i font sono ospitati localmente sul server senza chiamate a server esterni di profilazione.</li>
+            <li><strong>Archiviazione tecnica di sessione</strong>: viene utilizzato unicamente lo storage di sessione del browser (`sessionStorage`) per evitare di mostrare ripetutamente l'animazione di precarico all'utente durante la stessa sessione di navigazione.</li>
+          </ul>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-base font-semibold text-[#141414]">
+            4. Base giuridica e conservazione dei dati
+          </h2>
+          <p>
+            La base giuridica del trattamento è costituita dall'esecuzione di misure precontrattuali o contrattuali adottate su richiesta dell'interessato (art. 6, par. 1, lett. b GDPR).
+          </p>
+          <p>
+            I dati personali raccolti per le richieste di preventivo vengono conservati esclusivamente per il tempo strettamente necessario a gestire la richiesta o, in caso di esecuzione dell'intervento, per i tempi imposti dalla normativa civilistica e fiscale vigente.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-base font-semibold text-[#141414]">
+            5. Diritti dell'interessato
+          </h2>
+          <p>
+            In ogni momento l'utente può esercitare i propri diritti ai sensi degli artt. 15 e seguenti del GDPR, tra cui il diritto di accedere ai propri dati, richiederne la rettifica, la cancellazione o la limitazione del trattamento, inviando una comunicazione scritta a <a href="mailto:[EMAIL]" className="underline font-medium text-[#141414]">[EMAIL]</a>.
+          </p>
+        </section>
+
+        <div className="pt-8 border-t border-[#d9d7d2] text-xs text-[#141414]/60">
+          Ultimo aggiornamento: Dicembre 2026.
+        </div>
+
+      </div>
+
+      <div className="pt-4">
+        <Link to="/" label="Home" className="btn text-xs">
+          &larr; Torna alla Home
+        </Link>
+      </div>
+
+    </div>
+  );
+}

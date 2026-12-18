@@ -1,17 +1,72 @@
 <!doctype html>
 <html lang="it" class="scroll-smooth">
   <head>
+    <script>try{var d=document.documentElement,s=sessionStorage;if(s.getItem('pt-next'))d.classList.add('pt-enter');if(s.getItem('pre-seen')||s.getItem('pt-next'))d.classList.add('pre-seen')}catch(e){}</script>
+    <noscript><style>.pre,.pt{display:none!important}</style></noscript>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23D97706' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5'/><path d='M9 18h6'/><path d='M10 22h4'/></svg>" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Forma & Luce | Cartongesso d'Arredo, Gole LED & Architettura della Luce</title>
-    <meta name="description" content="Controsoffitti sartoriali, velette, gole luminose a scomparsa e cartongesso di pregio tra Monza, Brianza e Milano. Trasforma i tuoi spazi con l'architettura della luce." />
-    <!-- Fonts: Outfit (Display & Big Headings) + Plus Jakarta Sans (Clean Body & Precision) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>Forma & Luce | Cartongesso d'Arredo, Gole LED & Impianti Elettrici</title>
+    <meta name="description" content="Cartongesso d'arredo, velette, gole LED a scomparsa e impianti elettrici civili certificati tra Monza, Brianza e Milano. Unico referente per struttura e luce." />
+    <link rel="canonical" href="https://www.formaeluce.it/" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.formaeluce.it/" />
+    <meta property="og:title" content="Forma & Luce | Cartongesso d'Arredo & Architettura della Luce" />
+    <meta property="og:description" content="Cartongesso sartoriale, velette, gole luminose e impianti elettrici tra Monza e Milano. Lavori a regola d'arte." />
+    <meta property="og:image" content="/images/parete_led_pietra.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Forma & Luce | Cartongesso d'Arredo & Architettura della Luce" />
+    <meta name="twitter:description" content="Cartongesso sartoriale, velette, gole luminose e impianti elettrici tra Monza e Milano." />
+    <meta name="twitter:image" content="/images/parete_led_pietra.jpg" />
+
+    <!-- Structured Data: LocalBusiness (Electrician) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Electrician",
+      "name": "Forma & Luce",
+      "description": "Cartongesso d'arredo, velette, gole luminose LED e impianti elettrici civili certificati.",
+      "image": "/images/parete_led_pietra.jpg",
+      "telephone": "+39-345-2201831",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "[INDIRIZZO]",
+        "addressLocality": "Lesmo",
+        "addressRegion": "MB",
+        "postalCode": "[CAP]",
+        "addressCountry": "IT"
+      },
+      "url": "https://www.formaeluce.it",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:00",
+          "closes": "18:30"
+        }
+      ],
+      "priceRange": "€€",
+      "areaServed": ["Monza", "Brianza", "Milano"]
+    }
+    </script>
   </head>
-  <body class="bg-[#090A0F] text-[#F3F4F6] font-sans antialiased selection:bg-amber-500/30 selection:text-amber-200 overflow-x-hidden">
+  <body class="bg-[#f4f3f0] text-[#141414] antialiased selection:bg-[#d9d7d2] selection:text-[#141414]">
+    <!-- Accessibilità: Skip Link -->
+    <a href="#main-content" class="skip-link">Salta al contenuto principale</a>
+
+    <!-- Preloader da effects.js (eseguito solo alla prima visita della sessione) -->
+    <div class="pre" role="status" aria-live="polite">
+      <span class="pre__label">Forma &amp; Luce</span>
+      <div class="pre__n">0</div>
+      <div class="pre__bar"></div>
+    </div>
+
+    <!-- Pannello transizione di pagina -->
+    <div class="pt" aria-hidden="true"><span class="pt__label"></span></div>
+
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

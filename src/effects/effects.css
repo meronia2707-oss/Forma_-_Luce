@@ -1,0 +1,165 @@
+/* Stile B: bianco, grigio cemento, nero. Cambia solo queste variabili per ritoccare i colori. */
+:root {
+  --ink: #141414;
+  --paper: #f4f3f0;
+  --concrete: #d9d7d2;
+  --accent-yellow: #d1ae2e;
+  --ease: cubic-bezier(0.77, 0, 0.18, 1);
+}
+
+/* ---------- 1. Titolo a righe con mascherina ---------- */
+/* Nessun CSS richiesto: SplitText crea le maschere. Serve solo che il titolo non sia nascosto. */
+[data-split] { overflow: visible; }
+
+/* ---------- 7. Slider prima/dopo ---------- */
+.ba {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  touch-action: pan-y; /* il dito scorre la pagina in verticale, trascina lo slider in orizzontale */
+  cursor: ew-resize;
+  user-select: none;
+  -webkit-user-select: none;
+  background: var(--concrete);
+}
+.ba img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.ba__before {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 50% 0 0);
+}
+.ba__handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: #fff;
+  transform: translateX(-50%);
+  outline: none;
+}
+.ba__knob {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 2px;
+  background: #fff;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  font: 500 16px/1 system-ui, sans-serif;
+  letter-spacing: 2px;
+  transform: translate(-50%, -50%);
+  transition: transform 0.4s var(--ease);
+}
+.ba.is-drag .ba__knob,
+.ba__handle:focus-visible .ba__knob { transform: translate(-50%, -50%) scale(1.08); }
+.ba__handle:focus-visible .ba__knob { outline: 2px solid var(--ink); outline-offset: 3px; }
+.ba__tag {
+  position: absolute;
+  bottom: 14px;
+  padding: 4px 10px;
+  border-radius: 2px;
+  background: rgba(20, 20, 20, 0.85);
+  color: #fff;
+  font: 500 11px/1 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  pointer-events: none;
+}
+.ba__tag--before { left: 14px; }
+.ba__tag--after { right: 14px; }
+
+/* ---------- 10. Tasto con testo che scorre ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85em 1.6em;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ink);
+  font: 500 13px/1.2 'Plus Jakarta Sans', system-ui, sans-serif;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  cursor: pointer;
+  min-height: 44px;
+  transition: background-color 0.4s var(--ease), color 0.4s var(--ease), border-color 0.4s var(--ease);
+}
+.btn--solid { background: var(--ink); color: var(--paper); }
+.btn__mask { display: block; overflow: hidden; line-height: 1.25; }
+.btn__t { position: relative; display: block; transition: transform 0.55s var(--ease); }
+.btn__t::after { content: attr(data-text); position: absolute; left: 0; top: 100%; }
+@media (hover: hover) {
+  .btn:hover { background: var(--ink); color: var(--paper); }
+  .btn--solid:hover { background: transparent; color: var(--ink); }
+  .btn:hover .btn__t { transform: translateY(-100%); }
+}
+.btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.btn:focus-visible .btn__t { transform: translateY(-100%); }
+
+/* ---------- 13. Transizione di pagina con pannello ---------- */
+.pt {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ink);
+  color: var(--paper);
+  font: 500 clamp(20px, 3vw, 34px) / 1.1 system-ui, sans-serif;
+  transform: translateY(100%);
+  pointer-events: none;
+}
+html.pt-enter .pt { transform: translateY(0); } /* arrivo da una transizione: il pannello copre già tutto al primo frame */
+
+/* ---------- 14. Preloader ---------- */
+.pre {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: clamp(20px, 4vw, 40px);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+}
+.pre__label { font-size: 13px; }
+.pre__n {
+  font-size: clamp(72px, 14vw, 180px);
+  line-height: 0.85;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.pre__bar {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+html.is-loading { overflow: hidden; }
+html.pre-seen .pre { display: none; } /* già visto in questa sessione: niente lampo di preloader */
+
+/* ---------- Movimento ridotto ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .pre, .pt { display: none !important; }
+  .btn__t, .ba__knob { transition: none; }
+}
