@@ -9,6 +9,7 @@
     "preview": "vite preview --port 8081"
   },
   "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
     "@fontsource/plus-jakarta-sans": "^5.3.1",
     "@react-three/fiber": "^8.18.0",
     "gsap": "^3.15.1",

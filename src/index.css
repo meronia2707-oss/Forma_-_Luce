@@ -2,6 +2,11 @@
 @import '@fontsource/plus-jakarta-sans/500.css';
 @import '@fontsource/plus-jakarta-sans/600.css';
 @import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/cormorant-garamond/400.css';
+@import '@fontsource/cormorant-garamond/400-italic.css';
+@import '@fontsource/cormorant-garamond/500-italic.css';
+@import '@fontsource/cormorant-garamond/600-italic.css';
+@import '@fontsource/cormorant-garamond/600.css';
 @import './effects/effects.css';
 
 @tailwind base;
@@ -19,7 +24,7 @@
     background-color: var(--paper);
     color: var(--ink);
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-    line-height: 1.6;
+    line-height: 1.65;
     letter-spacing: -0.01em;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -28,17 +33,37 @@
   h1, h2, h3, h4 {
     color: var(--ink);
     font-weight: 600;
-    line-height: 1.15;
+    line-height: 1.12;
     letter-spacing: -0.025em;
   }
 
   p {
-    max-width: 70ch;
+    max-width: 68ch;
   }
 
   :focus-visible {
     outline: 2px solid var(--ink);
     outline-offset: 3px;
+  }
+}
+
+/* ============================================================
+   Nascondi il Cursore OS di Default solo quando Custom Cursor è Attivo
+   ============================================================ */
+@media (hover: hover) and (pointer: fine) {
+  html.has-custom-cursor,
+  html.has-custom-cursor body,
+  html.has-custom-cursor a,
+  html.has-custom-cursor button,
+  html.has-custom-cursor [role="button"],
+  html.has-custom-cursor input,
+  html.has-custom-cursor select,
+  html.has-custom-cursor textarea,
+  html.has-custom-cursor .cursor-pointer,
+  html.has-custom-cursor .interactive-card,
+  html.has-custom-cursor [data-ba],
+  html.has-custom-cursor .btn {
+    cursor: none !important;
   }
 }
 
@@ -59,15 +84,47 @@
   top: 16px;
 }
 
-/* Riquadro segnaposto cantiere con proporzioni calibrate */
-.placeholder-cantiere {
-  background: var(--concrete);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+/* Sottolineatura fluida stile World Music Studio */
+.hover-underline-reveal {
   position: relative;
-  overflow: hidden;
-  color: var(--ink);
-  border: 1px solid rgba(20, 20, 20, 0.12);
+  display: inline-block;
+  transition: color 0.25s ease;
+}
+.hover-underline-reveal::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: var(--ink);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hover-underline-reveal:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Card interattive con movimento liquido */
+.interactive-card {
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+              background-color 0.3s ease;
+  will-change: transform;
+}
+.interactive-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--ink);
+  box-shadow: 0 14px 34px -8px rgba(20, 20, 20, 0.09);
+}
+
+/* Effetto di scala morbida sulle immagini */
+.image-zoom-container img {
+  transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.image-zoom-container:hover img {
+  transform: scale(1.035);
 }

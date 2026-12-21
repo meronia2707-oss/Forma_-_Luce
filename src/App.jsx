@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import MobileBar from './components/MobileBar';
+import CustomCursor from './components/CustomCursor';
 import Home from './pages/Home';
 import Lavori from './pages/Lavori';
 import Servizi from './pages/Servizi';
@@ -128,6 +129,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#f4f3f0] text-[#141414]">
+      <CustomCursor />
       <Header currentPath={currentPath} />
       
       <main id="main-content" className="flex-1 focus:outline-none" tabIndex={-1}>

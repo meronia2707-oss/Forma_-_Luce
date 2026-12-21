@@ -93,22 +93,22 @@ export default function Lavori() {
     : lavori.filter(l => l.categoria === filter || (filter === 'entrambi' && l.categoria === 'entrambi'));
 
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-16 pb-24">
+    <div className="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 space-y-20 pb-28">
       
       {/* Intestazione Pagina */}
-      <header className="border-b border-[#d9d7d2] pb-8">
-        <span className="text-xs font-semibold uppercase tracking-wider text-[#141414]/60 block mb-2">
+      <header className="border-b border-[#d9d7d2] pb-10">
+        <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#141414]/50 block mb-2">
           Portfolio realizzazioni
         </span>
-        <h1 data-split className="text-3xl sm:text-5xl font-semibold text-[#141414]">
-          Lavori realizzati
+        <h1 data-split className="text-3xl sm:text-5xl lg:text-6xl font-semibold text-[#141414]">
+          Opere &amp; <span className="font-serif italic font-normal text-4xl sm:text-6xl lg:text-7xl">cantieri reali</span>
         </h1>
-        <p className="text-sm sm:text-base text-[#141414]/80 mt-3 max-w-2xl leading-relaxed">
-          Fotografie di cantieri svolti tra Monza, Brianza e Milano. Nessun rendering o immagine di repertorio.
+        <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed">
+          Fotografie e dettagli costruttivi di lavorazioni eseguite tra Monza, Brianza e Milano. Nessun rendering o immagine di repertorio.
         </p>
 
         {/* Filtri */}
-        <div className="flex flex-wrap gap-2 mt-8" role="tablist" aria-label="Filtra lavori">
+        <div className="flex flex-wrap gap-2.5 mt-9" role="tablist" aria-label="Filtra lavori">
           {categorie.map((c) => (
             <button
               key={c.id}
@@ -116,10 +116,10 @@ export default function Lavori() {
               role="tab"
               aria-selected={filter === c.id}
               onClick={() => setFilter(c.id)}
-              className={`text-xs px-3.5 py-2 rounded-[2px] border transition-colors ${
+              className={`text-xs uppercase tracking-wider px-4 py-2.5 border transition-all duration-300 ${
                 filter === c.id
                   ? 'bg-[#141414] text-[#f4f3f0] border-[#141414]'
-                  : 'bg-transparent text-[#141414] border-[#141414]/30 hover:border-[#141414]'
+                  : 'bg-transparent text-[#141414]/75 border-[#141414]/20 hover:border-[#141414] hover:text-[#141414]'
               }`}
             >
               {c.label}
@@ -130,15 +130,15 @@ export default function Lavori() {
 
       {/* Griglia Lavori */}
       <section aria-label="Galleria lavori">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10">
           {lavoriFiltrati.map((l) => (
             <article 
               key={l.id}
-              className="border border-[#d9d7d2] p-3 flex flex-col justify-between bg-[#f4f3f0]"
+              className="border border-[#d9d7d2] p-4 flex flex-col justify-between bg-[#f4f3f0] interactive-card group"
             >
               <div>
-                {/* Contenitore Foto (con RippleImage sulle 2 foto reali, normale sui segnaposto) */}
-                <div className="overflow-hidden aspect-[4/3] bg-[#d9d7d2] mb-4 relative">
+                {/* Contenitore Foto */}
+                <div className="overflow-hidden aspect-[4/3] bg-[#d9d7d2] mb-5 relative image-zoom-container">
                   {l.ripple ? (
                     <RippleImage
                       src={l.foto}
@@ -157,20 +157,20 @@ export default function Lavori() {
                   )}
                 </div>
 
-                <span className="text-[11px] uppercase tracking-wider text-[#141414]/60 font-semibold block mb-1">
+                <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-[#141414]/60 block mb-1.5">
                   {l.categoriaLabel}
                 </span>
 
-                <h2 className="text-base font-semibold text-[#141414] leading-snug">
+                <h2 className="text-base font-semibold text-[#141414] leading-snug group-hover:text-[#141414] transition-colors">
                   {l.titolo}
                 </h2>
 
-                <p className="text-xs text-[#141414]/80 mt-2 leading-relaxed">
+                <p className="text-xs text-[#141414]/75 mt-2.5 leading-relaxed">
                   {l.desc}
                 </p>
               </div>
 
-              <div className="mt-4 pt-3 border-t border-[#d9d7d2]/60 text-[11px] text-[#141414]/60 flex items-center justify-between">
+              <div className="mt-5 pt-3.5 border-t border-[#d9d7d2]/70 text-[11px] font-mono text-[#141414]/50 flex items-center justify-between">
                 <span>{l.luogo}</span>
                 {l.tipo === 'placeholder' && (
                   <span className="text-[10px] uppercase font-mono text-[#141414]/40">[Foto TODO]</span>
@@ -182,20 +182,20 @@ export default function Lavori() {
       </section>
 
       {/* Sezione Slider Prima / Dopo */}
-      <section className="border-t border-[#d9d7d2] pt-14">
-        <div className="max-w-3xl mx-auto text-center mb-8">
-          <span className="text-xs font-semibold uppercase tracking-wider text-[#141414]/60 block mb-1">
+      <section className="border-t border-[#d9d7d2] pt-16">
+        <div className="max-w-3xl mx-auto text-center mb-10">
+          <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#141414]/50 block mb-1">
             Confronto fotografico
           </span>
-          <h2 data-split className="text-2xl sm:text-3xl font-semibold text-[#141414]">
-            Dalla struttura al risultato finito
+          <h2 data-split className="text-3xl sm:text-4xl font-semibold text-[#141414]">
+            Dalla struttura al <span className="font-serif italic font-normal text-3xl sm:text-5xl">risultato finito</span>
           </h2>
-          <p className="text-xs sm:text-sm text-[#141414]/70 mt-2">
-            La pulizia del taglio e l'allineamento dei corpi illuminanti definiscono la qualità finale dell'opera.
+          <p className="text-xs sm:text-sm text-[#141414]/70 mt-2.5">
+            La pulizia del taglio, la rasatura a regola d'arte e l'allineamento dei profili LED definiscono il pregio finale.
           </p>
         </div>
 
-        <div className="max-w-3xl mx-auto border border-[#141414]/20 p-2 bg-[#f4f3f0]">
+        <div className="max-w-3xl mx-auto border border-[#141414]/25 p-2.5 bg-[#f4f3f0] interactive-card">
           <BeforeAfterSlider
             beforeSrc="/images/prima_cantiere.svg"
             beforeAlt="Stato grezzo cantiere"
@@ -207,15 +207,15 @@ export default function Lavori() {
       </section>
 
       {/* Box Richiesta Preventivo */}
-      <div className="border border-[#141414] p-8 text-center max-w-2xl mx-auto">
-        <h2 className="text-xl font-semibold text-[#141414]">
-          Vuoi realizzare un intervento simile a casa tua?
+      <div className="border border-[#141414] p-10 sm:p-14 text-center max-w-2xl mx-auto interactive-card">
+        <h2 className="text-2xl font-semibold text-[#141414]">
+          Vuoi realizzare un intervento simile nel tuo <span className="font-serif italic font-normal text-3xl">immobile</span>?
         </h2>
-        <p className="text-xs text-[#141414]/80 mt-2 leading-relaxed">
-          Descrivi l'ambiente o invia una foto per ricevere una stima indicativa e concordare il sopralluogo sul posto.
+        <p className="text-xs sm:text-sm text-[#141414]/75 mt-2.5 leading-relaxed">
+          Invia foto o misure per ricevere una stima preliminare e concordare un sopralluogo tecnico senza impegno.
         </p>
-        <div className="mt-6 flex justify-center">
-          <Link to="/contatti" label="Contatti" className="btn btn--solid">
+        <div className="mt-7 flex justify-center">
+          <Link to="/contatti" label="Contatti" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5">
             Richiedi preventivo gratuito
           </Link>
         </div>
