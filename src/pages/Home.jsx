@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <div className="space-y-28 sm:space-y-36 pb-28">
       
-      {/* ─── 1. HERO CON POLVERE SOTTILE, SLOGAN RICHIESTO E CORSIVO ELEGANTE ─── */}
+      {/* ─── 1. HERO CON POLVERE SOTTILE E TIPOGRAFIA EDITORIALE (STILE SAMPLE) ─── */}
       <section 
         className="relative pt-16 sm:pt-24 pb-16 border-b border-[#d9d7d2]/70 overflow-hidden" 
         style={{ position: 'relative' }}
@@ -25,35 +25,35 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
             
             {/* Testi Hero */}
-            <div className="lg:col-span-7 space-y-7">
-              <div className="inline-flex items-center gap-2.5 px-3 py-1 border border-[#141414]/15 bg-[#141414]/[0.02]">
-                <span 
-                  className="w-1.5 h-1.5 rounded-full inline-block"
-                  style={{ backgroundColor: 'var(--accent-yellow)' }}
-                  aria-hidden="true"
-                />
-                <span className="text-[11px] font-mono uppercase tracking-[0.2em] text-[#141414]/70">
-                  Monza &bull; Brianza &bull; Milano
+            <div className="lg:col-span-7 space-y-6">
+              
+              {/* Scritta piccola sopra (stile 'For commissions, collaborations...') */}
+              <p className="text-xs sm:text-sm text-[#141414]/60 font-normal tracking-wide">
+                Per ristrutturazioni, opere sartoriali e consulenze d'arredo.
+              </p>
+
+              {/* Titoli grandi editoriali (stile 'Have a space in mind? / Let’s give it form.') */}
+              <div className="space-y-1">
+                <span className="block font-serif text-3xl sm:text-5xl lg:text-6xl font-normal text-[#141414]/60 leading-[1.12]">
+                  Hai uno spazio in mente?
                 </span>
+                <h1 data-split className="font-serif text-4xl sm:text-6xl lg:text-7xl font-medium text-[#141414] leading-[1.05]">
+                  Diamo forma alla tua casa.
+                </h1>
               </div>
 
-              {/* SLOGAN ESATTO RICHIESTO: “Diamo forma alla tua casa.” */}
-              <h1 data-split className="text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tight text-[#141414] leading-[1.04]">
-                Diamo <span className="font-serif italic font-normal text-5xl sm:text-7xl lg:text-8xl text-[#141414]">forma</span> alla tua casa.
-              </h1>
-
-              {/* SOTTO: “Cartongesso, impianti elettrici e ristrutturazioni rapide.” */}
-              <div className="space-y-2.5">
-                <p className="text-lg sm:text-xl font-medium text-[#141414] leading-snug">
-                  Cartongesso, impianti elettrici e <span className="font-serif italic text-xl sm:text-2xl font-normal">ristrutturazioni rapide</span>.
+              {/* SOTTO: Slogan secondario in sans pulito e raffinato */}
+              <div className="space-y-2 pt-1">
+                <p className="text-base sm:text-lg font-medium text-[#141414] leading-snug">
+                  Cartongesso, impianti elettrici e ristrutturazioni rapide.
                 </p>
-                <p className="text-sm sm:text-base text-[#141414]/75 leading-relaxed max-w-xl">
+                <p className="text-xs sm:text-sm text-[#141414]/70 leading-relaxed max-w-xl">
                   Controsoffitti sartoriali, velette e gole LED a scomparsa totale. 
-                  Un solo artigiano specializzato per la struttura e l'impiantistica, con tempi certi e cantiere pulito.
+                  Un solo artigiano specializzato per la struttura e l'impiantistica tra Monza, Brianza e Milano.
                 </p>
               </div>
 
-              <div className="pt-2 flex flex-wrap items-center gap-4">
+              <div className="pt-3 flex flex-wrap items-center gap-4">
                 <Link to="/contatti" label="Contatti" className="btn btn--solid uppercase tracking-wider text-xs px-6 py-3">
                   Richiedi preventivo
                 </Link>
@@ -62,8 +62,13 @@ export default function Home() {
                 </Link>
               </div>
 
-              <div className="pt-2 text-xs text-[#141414]/60 flex items-center gap-3">
-                <span className="font-serif italic text-sm text-[#141414]/80">&ldquo;Nessun intermediario, massima cura dei dettagli.&rdquo;</span>
+              <div className="pt-2 text-[11px] font-mono text-[#141414]/50 flex items-center gap-2">
+                <span 
+                  className="w-1.5 h-1.5 rounded-full inline-block"
+                  style={{ backgroundColor: 'var(--accent-yellow)' }}
+                  aria-hidden="true"
+                />
+                <span>Sopralluoghi e preventivi trasparenti senza intermediari</span>
               </div>
             </div>
 
@@ -78,7 +83,7 @@ export default function Home() {
                   className="w-full"
                 />
                 <div className="mt-3 px-1.5 flex items-baseline justify-between text-xs text-[#141414]/80">
-                  <span className="font-medium">Parete in pietra naturale e <span className="font-serif italic text-sm">gola LED</span></span>
+                  <span className="font-medium font-serif text-sm">Parete in pietra naturale e gola LED</span>
                   <span className="text-[11px] font-mono text-[#141414]/50">Lesmo (MB)</span>
                 </div>
               </div>
@@ -88,15 +93,15 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ─── 2. TRE LAVORI IN EVIDENZA (PROPORZIONI ELEGANTE & HOVER REATTIVO) ─── */}
+      {/* ─── 2. TRE LAVORI IN EVIDENZA ─── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-4 mb-12 pb-4 border-b border-[#d9d7d2]">
           <div>
-            <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#141414]/50 block mb-1">
-              01 / Selezione cantieri
-            </span>
-            <h2 data-split className="text-3xl sm:text-4xl font-semibold text-[#141414]">
-              Lavori <span className="font-serif italic font-normal text-3xl sm:text-5xl">recenti</span>
+            <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
+              Selezione di cantieri finiti
+            </p>
+            <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+              Lavori recenti.
             </h2>
           </div>
           <Link to="/lavori" label="Lavori" className="text-xs uppercase tracking-wider font-semibold text-[#141414] hover-underline-reveal">
@@ -120,7 +125,7 @@ export default function Home() {
               <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-[#141414]/60 block mb-1.5">
                 Cartongesso &bull; Luce LED
               </span>
-              <h3 className="text-base font-semibold text-[#141414] leading-snug group-hover:text-[#141414] transition-colors">
+              <h3 className="font-serif text-lg font-medium text-[#141414] leading-snug">
                 Gola luminosa radente su pietra a spacco
               </h3>
               <p className="text-xs text-[#141414]/75 mt-2.5 leading-relaxed">
@@ -129,7 +134,7 @@ export default function Home() {
             </div>
             <div className="mt-5 pt-3.5 border-t border-[#d9d7d2]/70 text-[11px] font-mono text-[#141414]/50 flex items-center justify-between">
               <span>Lesmo (MB)</span>
-              <span className="text-[#141414]/40 font-serif italic text-xs">Finito</span>
+              <span className="text-[#141414]/40 font-mono text-[10px] uppercase">Completato</span>
             </div>
           </article>
 
@@ -147,7 +152,7 @@ export default function Home() {
               <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-[#141414]/60 block mb-1.5">
                 Cartongesso &bull; Impianti
               </span>
-              <h3 className="text-base font-semibold text-[#141414] leading-snug group-hover:text-[#141414] transition-colors">
+              <h3 className="font-serif text-lg font-medium text-[#141414] leading-snug">
                 Riqualificazione sottotetto e tagli luce inclinati
               </h3>
               <p className="text-xs text-[#141414]/75 mt-2.5 leading-relaxed">
@@ -156,7 +161,7 @@ export default function Home() {
             </div>
             <div className="mt-5 pt-3.5 border-t border-[#d9d7d2]/70 text-[11px] font-mono text-[#141414]/50 flex items-center justify-between">
               <span>Monza (MB)</span>
-              <span className="text-[#141414]/40 font-serif italic text-xs">Finito</span>
+              <span className="text-[#141414]/40 font-mono text-[10px] uppercase">Completato</span>
             </div>
           </article>
 
@@ -175,7 +180,7 @@ export default function Home() {
               <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-[#141414]/60 block mb-1.5">
                 Cartongesso d'arredo
               </span>
-              <h3 className="text-base font-semibold text-[#141414] leading-snug group-hover:text-[#141414] transition-colors">
+              <h3 className="font-serif text-lg font-medium text-[#141414] leading-snug">
                 Controsoffitto open space con veletta perimetrale
               </h3>
               <p className="text-xs text-[#141414]/75 mt-2.5 leading-relaxed">
@@ -184,21 +189,21 @@ export default function Home() {
             </div>
             <div className="mt-5 pt-3.5 border-t border-[#d9d7d2]/70 text-[11px] font-mono text-[#141414]/50 flex items-center justify-between">
               <span>Brianza (MB)</span>
-              <span className="text-[#141414]/40 font-serif italic text-xs">In corso</span>
+              <span className="text-[#141414]/40 font-mono text-[10px] uppercase">In cantiere</span>
             </div>
           </article>
 
         </div>
       </section>
 
-      {/* ─── 3. SLIDER PRIMA / DOPO (EFFETTO 7) ─── */}
+      {/* ─── 3. SLIDER PRIMA / DOPO ─── */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-10">
-          <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#141414]/50 block mb-1">
-            02 / Confronto fotografico
-          </span>
-          <h2 data-split className="text-3xl sm:text-4xl font-semibold text-[#141414]">
-            Dalla struttura alla <span className="font-serif italic font-normal text-3xl sm:text-5xl">luce finita</span>
+          <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
+            Confronto fotografico
+          </p>
+          <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+            Dalla struttura alla luce finita.
           </h2>
           <p className="text-xs sm:text-sm text-[#141414]/70 mt-2.5 max-w-md mx-auto">
             Trascina il cursore orizzontale per osservare il passaggio dal grezzo dell'orditura alla rasatura complanare con luce accesa.
@@ -224,12 +229,11 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
             
             <div className="md:col-span-5 space-y-2">
-              <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#141414]/50 block">
-                03 / Competenze coordinate
-              </span>
-              <h2 data-split className="text-3xl sm:text-4xl font-semibold text-[#141414]">
-                I due mestieri, <br />
-                <span className="font-serif italic font-normal text-3xl sm:text-5xl">una sola mano</span>.
+              <p className="text-xs text-[#141414]/60 font-normal tracking-wide">
+                Competenze coordinate
+              </p>
+              <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+                I due mestieri, una sola mano.
               </h2>
               <p className="text-xs text-[#141414]/65 pt-2 max-w-sm leading-relaxed">
                 Nessun rimpallo di responsabilità: chi costruisce le velette è lo stesso professionista che stende le linee e allaccia i LED.
@@ -239,7 +243,7 @@ export default function Home() {
             <div className="md:col-span-7 space-y-6">
               <div className="border border-[#d9d7d2] p-6 bg-[#f4f3f0] interactive-card">
                 <span className="text-[10px] font-mono uppercase tracking-widest text-[#141414]/50 block mb-1">Disciplina A</span>
-                <h3 className="text-lg font-semibold text-[#141414] mb-1.5">
+                <h3 className="font-serif text-xl font-medium text-[#141414] mb-1.5">
                   Cartongesso d'arredo &amp; rasatura Q4
                 </h3>
                 <p className="text-xs sm:text-sm text-[#141414]/80 leading-relaxed">
@@ -249,7 +253,7 @@ export default function Home() {
 
               <div className="border border-[#d9d7d2] p-6 bg-[#f4f3f0] interactive-card">
                 <span className="text-[10px] font-mono uppercase tracking-widest text-[#141414]/50 block mb-1">Disciplina B</span>
-                <h3 className="text-lg font-semibold text-[#141414] mb-1.5">
+                <h3 className="font-serif text-xl font-medium text-[#141414] mb-1.5">
                   Impianti elettrici civili &amp; illuminazione LED
                 </h3>
                 <p className="text-xs sm:text-sm text-[#141414]/80 leading-relaxed">
@@ -262,14 +266,14 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ─── 5. COME LAVORO (NUMERATI CON ACCENTO ELEGANTE) ─── */}
+      {/* ─── 5. COME LAVORO ─── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="mb-12">
-          <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#141414]/50 block mb-1">
-            04 / Metodo di lavoro
-          </span>
-          <h2 data-split className="text-3xl sm:text-4xl font-semibold text-[#141414]">
-            Il nostro <span className="font-serif italic font-normal text-3xl sm:text-5xl">metodo</span>
+          <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
+            Metodo di lavoro
+          </p>
+          <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+            Il nostro metodo.
           </h2>
         </div>
 
@@ -301,10 +305,10 @@ export default function Home() {
               className="border border-[#d9d7d2] p-6 bg-[#f4f3f0] interactive-card flex flex-col justify-between"
             >
               <div>
-                <span className="font-serif italic text-2xl text-[#141414]/40 block mb-4">
+                <span className="font-serif text-2xl text-[#141414]/40 block mb-4">
                   {item.step}.
                 </span>
-                <h3 className="text-base font-semibold text-[#141414] mb-2">
+                <h3 className="font-serif text-lg font-medium text-[#141414] mb-2">
                   {item.title}
                 </h3>
                 <p className="text-xs text-[#141414]/75 leading-relaxed">
@@ -319,11 +323,11 @@ export default function Home() {
       {/* ─── 6. CTA FINALE ─── */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
         <div className="border border-[#141414] p-10 sm:p-16 bg-[#f4f3f0] interactive-card">
-          <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#141414]/50 block mb-2">
+          <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-2">
             Inizia da qui
-          </span>
-          <h2 data-split className="text-3xl sm:text-5xl font-semibold text-[#141414]">
-            Diamo vita al tuo <span className="font-serif italic font-normal text-4xl sm:text-6xl">progetto</span>.
+          </p>
+          <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+            Diamo vita al tuo progetto.
           </h2>
           <p className="text-xs sm:text-sm text-[#141414]/75 mt-3 max-w-lg mx-auto leading-relaxed">
             Invia una foto della stanza o una piantina. Rispondo direttamente per fissare un sopralluogo tecnico senza impegno.

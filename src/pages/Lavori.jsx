@@ -97,13 +97,13 @@ export default function Lavori() {
       
       {/* Intestazione Pagina */}
       <header className="border-b border-[#d9d7d2] pb-10">
-        <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#141414]/50 block mb-2">
+        <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-2">
           Portfolio realizzazioni
-        </span>
-        <h1 data-split className="text-3xl sm:text-5xl lg:text-6xl font-semibold text-[#141414]">
-          Opere &amp; <span className="font-serif italic font-normal text-4xl sm:text-6xl lg:text-7xl">cantieri reali</span>
+        </p>
+        <h1 data-split className="font-serif text-3xl sm:text-5xl lg:text-6xl font-medium text-[#141414]">
+          Opere &amp; cantieri reali.
         </h1>
-        <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed">
+        <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed font-sans">
           Fotografie e dettagli costruttivi di lavorazioni eseguite tra Monza, Brianza e Milano. Nessun rendering o immagine di repertorio.
         </p>
 
@@ -116,7 +116,7 @@ export default function Lavori() {
               role="tab"
               aria-selected={filter === c.id}
               onClick={() => setFilter(c.id)}
-              className={`text-xs uppercase tracking-wider px-4 py-2.5 border transition-all duration-300 ${
+              className={`text-xs uppercase tracking-wider px-4 py-2.5 border transition-all duration-300 font-sans ${
                 filter === c.id
                   ? 'bg-[#141414] text-[#f4f3f0] border-[#141414]'
                   : 'bg-transparent text-[#141414]/75 border-[#141414]/20 hover:border-[#141414] hover:text-[#141414]'
@@ -161,11 +161,11 @@ export default function Lavori() {
                   {l.categoriaLabel}
                 </span>
 
-                <h2 className="text-base font-semibold text-[#141414] leading-snug group-hover:text-[#141414] transition-colors">
+                <h2 className="font-serif text-lg font-medium text-[#141414] leading-snug group-hover:text-[#141414] transition-colors">
                   {l.titolo}
                 </h2>
 
-                <p className="text-xs text-[#141414]/75 mt-2.5 leading-relaxed">
+                <p className="text-xs text-[#141414]/75 mt-2.5 leading-relaxed font-sans">
                   {l.desc}
                 </p>
               </div>
@@ -184,13 +184,13 @@ export default function Lavori() {
       {/* Sezione Slider Prima / Dopo */}
       <section className="border-t border-[#d9d7d2] pt-16">
         <div className="max-w-3xl mx-auto text-center mb-10">
-          <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#141414]/50 block mb-1">
+          <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
             Confronto fotografico
-          </span>
-          <h2 data-split className="text-3xl sm:text-4xl font-semibold text-[#141414]">
-            Dalla struttura al <span className="font-serif italic font-normal text-3xl sm:text-5xl">risultato finito</span>
+          </p>
+          <h2 data-split className="font-serif text-3xl sm:text-4xl font-medium text-[#141414]">
+            Dalla struttura al risultato finito.
           </h2>
-          <p className="text-xs sm:text-sm text-[#141414]/70 mt-2.5">
+          <p className="text-xs sm:text-sm text-[#141414]/70 mt-2.5 font-sans">
             La pulizia del taglio, la rasatura a regola d'arte e l'allineamento dei profili LED definiscono il pregio finale.
           </p>
         </div>
@@ -208,10 +208,13 @@ export default function Lavori() {
 
       {/* Box Richiesta Preventivo */}
       <div className="border border-[#141414] p-10 sm:p-14 text-center max-w-2xl mx-auto interactive-card">
-        <h2 className="text-2xl font-semibold text-[#141414]">
-          Vuoi realizzare un intervento simile nel tuo <span className="font-serif italic font-normal text-3xl">immobile</span>?
+        <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
+          Preventivo diretto
+        </p>
+        <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#141414]">
+          Vuoi realizzare un intervento simile?
         </h2>
-        <p className="text-xs sm:text-sm text-[#141414]/75 mt-2.5 leading-relaxed">
+        <p className="text-xs sm:text-sm text-[#141414]/75 mt-2.5 leading-relaxed font-sans">
           Invia foto o misure per ricevere una stima preliminare e concordare un sopralluogo tecnico senza impegno.
         </p>
         <div className="mt-7 flex justify-center">

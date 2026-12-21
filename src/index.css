@@ -2,10 +2,12 @@
 @import '@fontsource/plus-jakarta-sans/500.css';
 @import '@fontsource/plus-jakarta-sans/600.css';
 @import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/playfair-display/400.css';
+@import '@fontsource/playfair-display/500.css';
+@import '@fontsource/playfair-display/600.css';
+@import '@fontsource/playfair-display/700.css';
 @import '@fontsource/cormorant-garamond/400.css';
 @import '@fontsource/cormorant-garamond/400-italic.css';
-@import '@fontsource/cormorant-garamond/500-italic.css';
-@import '@fontsource/cormorant-garamond/600-italic.css';
 @import '@fontsource/cormorant-garamond/600.css';
 @import './effects/effects.css';
 
@@ -15,7 +17,6 @@
 
 @layer base {
   html {
-    scroll-behavior: smooth;
     background-color: var(--paper);
     color: var(--ink);
   }
@@ -30,11 +31,13 @@
     -moz-osx-font-smoothing: grayscale;
   }
 
+  /* Titoli con serif elegante ad alto contrasto (stile immagine di riferimento) */
   h1, h2, h3, h4 {
     color: var(--ink);
-    font-weight: 600;
-    line-height: 1.12;
-    letter-spacing: -0.025em;
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
   }
 
   p {
@@ -45,6 +48,48 @@
     outline: 2px solid var(--ink);
     outline-offset: 3px;
   }
+}
+
+/* ============================================================
+   Barra di Scorrimento Laterale Minima e Semi-Nascosta
+   ============================================================ */
+/* Webkit (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 20, 20, 0.12);
+  border-radius: 9999px;
+  transition: background 0.3s ease;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 20, 20, 0.35);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(20, 20, 20, 0.12) transparent;
+}
+
+/* ============================================================
+   Stili Lenis Smooth Scroll
+   ============================================================ */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
 }
 
 /* ============================================================

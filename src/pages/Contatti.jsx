@@ -40,13 +40,13 @@ export default function Contatti() {
       
       {/* Intestazione */}
       <header className="border-b border-[#d9d7d2] pb-10">
-        <span className="text-[11px] font-mono uppercase tracking-[0.22em] text-[#141414]/50 block mb-2">
+        <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-2">
           Richiesta informazioni &bull; Preventivi
-        </span>
-        <h1 data-split className="text-3xl sm:text-5xl lg:text-6xl font-semibold text-[#141414]">
-          Parla con <span className="font-serif italic font-normal text-4xl sm:text-6xl lg:text-7xl">l'artigiano</span>
+        </p>
+        <h1 data-split className="font-serif text-3xl sm:text-5xl lg:text-6xl font-medium text-[#141414]">
+          Parla con l'artigiano.
         </h1>
-        <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed">
+        <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed font-sans">
           Nessun centralino o venditore intermediario. Parli direttamente con il titolare per concordare il sopralluogo tecnico sul posto.
         </p>
       </header>
@@ -57,11 +57,11 @@ export default function Contatti() {
         <div className="lg:col-span-5 space-y-8">
           
           <div className="border border-[#d9d7d2] p-8 bg-[#f4f3f0] interactive-card space-y-6">
-            <h2 className="text-lg font-semibold text-[#141414]">
-              Riferimenti <span className="font-serif italic font-normal text-xl">diretti</span>
+            <h2 className="font-serif text-2xl font-medium text-[#141414]">
+              Riferimenti diretti.
             </h2>
 
-            <div className="space-y-5 text-xs">
+            <div className="space-y-5 text-xs font-sans">
               <div>
                 <span className="text-[#141414]/50 block mb-1 uppercase font-mono tracking-wider text-[11px]">
                   Telefono &bull; Chiamate dirette
@@ -105,8 +105,8 @@ export default function Contatti() {
             </div>
           </div>
 
-          <div className="border border-[#d9d7d2] p-8 bg-[#f4f3f0] interactive-card space-y-4 text-xs">
-            <h3 className="font-semibold text-sm text-[#141414]">
+          <div className="border border-[#d9d7d2] p-8 bg-[#f4f3f0] interactive-card space-y-4 text-xs font-sans">
+            <h3 className="font-serif text-lg font-medium text-[#141414]">
               Zona di intervento &bull; Orari
             </h3>
             
@@ -123,17 +123,17 @@ export default function Contatti() {
 
         </div>
 
-        {/* Modulo di contatto (100% funzionante via WhatsApp senza backend finto) */}
+        {/* Modulo di contatto */}
         <div className="lg:col-span-7">
           <div className="border border-[#141414] p-8 sm:p-12 bg-[#f4f3f0] interactive-card">
-            <h2 className="text-2xl font-semibold text-[#141414] mb-2">
-              Richiedi stima o <span className="font-serif italic font-normal text-3xl">sopralluogo</span>
+            <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#141414] mb-2">
+              Richiedi stima o sopralluogo.
             </h2>
-            <p className="text-xs text-[#141414]/75 mb-8 leading-relaxed">
+            <p className="text-xs text-[#141414]/75 mb-8 leading-relaxed font-sans">
               Compila i campi: il messaggio viene formattato automaticamente e aperto in WhatsApp per fissare la data del sopralluogo tecnico.
             </p>
 
-            <form onSubmit={handleSubmit} className="space-y-5">
+            <form onSubmit={handleSubmit} className="space-y-5 font-sans">
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>

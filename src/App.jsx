@@ -3,6 +3,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import MobileBar from './components/MobileBar';
 import CustomCursor from './components/CustomCursor';
+import { useLenis } from './hooks/useLenis';
 import Home from './pages/Home';
 import Lavori from './pages/Lavori';
 import Servizi from './pages/Servizi';
@@ -20,6 +21,8 @@ import {
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 export default function App() {
+  useLenis();
+
   const [currentPath, setCurrentPath] = useState(() => {
     return window.location.pathname || '/';
   });
