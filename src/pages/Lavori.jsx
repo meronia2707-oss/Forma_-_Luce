@@ -101,7 +101,7 @@ export default function Lavori() {
         <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-2">
           Portfolio realizzazioni
         </p>
-        <h1 data-split className="font-serif text-3xl sm:text-5xl lg:text-6xl font-medium text-[#141414]">
+        <h1 data-split className="font-serif italic text-3xl sm:text-5xl lg:text-6xl font-normal text-[#141414]">
           Opere &amp; cantieri reali.
         </h1>
         <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed font-sans">

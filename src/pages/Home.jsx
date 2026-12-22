@@ -33,12 +33,12 @@ export default function Home() {
                 Per ristrutturazioni, opere sartoriali e consulenze d'arredo.
               </p>
 
-              {/* Titoli grandi editoriali (stile 'Have a space in mind? / Let’s give it form.') */}
+              {/* Titoli grandi editoriali in corsivo Cormorant Garamond come da richiesta */}
               <div className="space-y-1">
-                <span className="block font-serif text-3xl sm:text-5xl lg:text-6xl font-normal text-[#141414]/60 leading-[1.12]">
+                <span className="block font-serif italic text-3xl sm:text-5xl lg:text-6xl font-normal text-[#141414]/60 leading-[1.12]">
                   Hai uno spazio in mente?
                 </span>
-                <h1 data-split className="font-serif text-4xl sm:text-6xl lg:text-7xl font-medium text-[#141414] leading-[1.05]">
+                <h1 data-split className="font-serif italic text-4xl sm:text-6xl lg:text-7xl font-normal text-[#141414] leading-[1.05]">
                   Diamo forma alla tua casa.
                 </h1>
               </div>
@@ -101,7 +101,7 @@ export default function Home() {
             <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
               Selezione di cantieri finiti
             </p>
-            <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+            <h2 data-split className="font-serif italic text-3xl sm:text-5xl font-normal text-[#141414]">
               Lavori recenti.
             </h2>
           </div>
@@ -139,7 +139,7 @@ export default function Home() {
           <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
             Confronto fotografico
           </p>
-          <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+          <h2 data-split className="font-serif italic text-3xl sm:text-5xl font-normal text-[#141414]">
             Dalla struttura alla luce finita.
           </h2>
           <p className="text-xs sm:text-sm text-[#141414]/70 mt-2.5 max-w-md mx-auto">
@@ -169,7 +169,7 @@ export default function Home() {
               <p className="text-xs text-[#141414]/60 font-normal tracking-wide">
                 Competenze coordinate
               </p>
-              <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+              <h2 data-split className="font-serif italic text-3xl sm:text-5xl font-normal text-[#141414]">
                 I due mestieri, una sola mano.
               </h2>
               <p className="text-xs text-[#141414]/65 pt-2 max-w-sm leading-relaxed">
@@ -209,7 +209,7 @@ export default function Home() {
           <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
             Metodo di lavoro
           </p>
-          <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+          <h2 data-split className="font-serif italic text-3xl sm:text-5xl font-normal text-[#141414]">
             Il nostro metodo.
           </h2>
         </div>
@@ -263,7 +263,7 @@ export default function Home() {
           <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-2">
             Inizia da qui
           </p>
-          <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+          <h2 data-split className="font-serif italic text-3xl sm:text-5xl font-normal text-[#141414]">
             Diamo vita al tuo progetto.
           </h2>
           <p className="text-xs sm:text-sm text-[#141414]/75 mt-3 max-w-lg mx-auto leading-relaxed">

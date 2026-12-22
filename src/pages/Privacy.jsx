@@ -10,7 +10,7 @@ export default function Privacy() {
         <span className="text-xs font-semibold uppercase tracking-wider text-[#141414]/60 block mb-2">
           Note legali &bull; Trattamento dati
         </span>
-        <h1 data-split className="text-3xl sm:text-5xl font-semibold text-[#141414]">
+        <h1 data-split className="font-serif italic text-3xl sm:text-5xl font-normal text-[#141414]">
           Informativa sulla privacy
         </h1>
         <p className="text-xs sm:text-sm text-[#141414]/80 mt-3 leading-relaxed">

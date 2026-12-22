@@ -2,13 +2,20 @@
 @import '@fontsource/plus-jakarta-sans/500.css';
 @import '@fontsource/plus-jakarta-sans/600.css';
 @import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/cormorant-garamond/300.css';
+@import '@fontsource/cormorant-garamond/300-italic.css';
+@import '@fontsource/cormorant-garamond/400.css';
+@import '@fontsource/cormorant-garamond/400-italic.css';
+@import '@fontsource/cormorant-garamond/500.css';
+@import '@fontsource/cormorant-garamond/500-italic.css';
+@import '@fontsource/cormorant-garamond/600.css';
+@import '@fontsource/cormorant-garamond/600-italic.css';
+@import '@fontsource/cormorant-garamond/700.css';
+@import '@fontsource/cormorant-garamond/700-italic.css';
 @import '@fontsource/playfair-display/400.css';
 @import '@fontsource/playfair-display/500.css';
 @import '@fontsource/playfair-display/600.css';
 @import '@fontsource/playfair-display/700.css';
-@import '@fontsource/cormorant-garamond/400.css';
-@import '@fontsource/cormorant-garamond/400-italic.css';
-@import '@fontsource/cormorant-garamond/600.css';
 @import './effects/effects.css';
 
 @tailwind base;
@@ -31,13 +38,24 @@
     -moz-osx-font-smoothing: grayscale;
   }
 
-  /* Titoli con serif elegante ad alto contrasto (stile immagine di riferimento) */
-  h1, h2, h3, h4 {
+  /* Titoli con Cormorant Garamond: i titoli grossi (h1, h2) in corsivo elegante come da richiesta */
+  h1, h2 {
     color: var(--ink);
-    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+  }
+
+  /* I titoli minori (h3, h4) e le parole piccole restano normali (non in corsivo) */
+  h3, h4 {
+    color: var(--ink);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: normal;
     font-weight: 500;
-    line-height: 1.1;
-    letter-spacing: -0.015em;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
   }
 
   p {

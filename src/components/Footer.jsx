@@ -9,7 +9,9 @@ export default function Footer() {
         {/* Col 1: Brand & Dati attività */}
         <div className="md:col-span-5 space-y-3">
           <div className="flex items-center gap-2">
-            <span className="font-semibold text-base text-[#141414]">FORMA &amp; LUCE</span>
+            <span className="font-serif text-2xl font-normal tracking-[-0.01em] text-[#141414] leading-none">
+              Forma &amp; Luce
+            </span>
             <span 
               className="w-1.5 h-1.5 rounded-full inline-block"
               style={{ backgroundColor: 'var(--accent-yellow)' }}
@@ -80,7 +82,17 @@ export default function Footer() {
 
       <div className="max-w-6xl mx-auto mt-12 pt-6 border-t border-[#d9d7d2]/60 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#141414]/60 gap-3">
         <p>© {new Date().getFullYear()} Forma &amp; Luce. Tutti i diritti riservati.</p>
-        <p>Sito web moderno e leggero, senza tracciamento di terze parti.</p>
+        <div className="flex items-center gap-4">
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new CustomEvent('app:replay-intro'))}
+            className="hover:text-[#141414] transition-colors underline decoration-[#d9d7d2] hover:decoration-[#141414] cursor-pointer"
+          >
+            Rivedi l’intro animata
+          </button>
+          <span>&bull;</span>
+          <p>Sito web moderno e leggero, senza tracciamento di terze parti.</p>
+        </div>
       </div>
     </footer>
   );

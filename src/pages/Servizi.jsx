@@ -10,7 +10,7 @@ export default function Servizi() {
         <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-2">
           Opere &bull; Competenze integrate
         </p>
-        <h1 data-split className="font-serif text-3xl sm:text-5xl lg:text-6xl font-medium text-[#141414]">
+        <h1 data-split className="font-serif italic text-3xl sm:text-5xl lg:text-6xl font-normal text-[#141414]">
           Servizi &amp; opere su misura.
         </h1>
         <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed font-sans">
@@ -22,7 +22,7 @@ export default function Servizi() {
       <section className="space-y-10">
         <div className="flex items-baseline gap-4 border-b border-[#d9d7d2] pb-4">
           <span className="text-xs font-mono font-semibold text-[#141414]/40">01</span>
-          <h2 data-split className="font-serif text-2xl sm:text-4xl font-medium text-[#141414]">
+          <h2 data-split className="font-serif italic text-2xl sm:text-4xl font-normal text-[#141414]">
             Opere sartoriali in cartongesso.
           </h2>
         </div>
@@ -81,7 +81,7 @@ export default function Servizi() {
       <section className="space-y-10">
         <div className="flex items-baseline gap-4 border-b border-[#d9d7d2] pb-4">
           <span className="text-xs font-mono font-semibold text-[#141414]/40">02</span>
-          <h2 data-split className="font-serif text-2xl sm:text-4xl font-medium text-[#141414]">
+          <h2 data-split className="font-serif italic text-2xl sm:text-4xl font-normal text-[#141414]">
             Impianti elettrici &amp; architettura della luce.
           </h2>
         </div>
@@ -156,7 +156,7 @@ export default function Servizi() {
         <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
           Sopralluogo sul posto
         </p>
-        <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#141414]">
+        <h2 className="font-serif italic text-2xl sm:text-3xl font-normal text-[#141414]">
           Vuoi un computo chiaro per il tuo immobile?
         </h2>
         <p className="text-xs sm:text-sm text-[#141414]/75 mt-3 max-w-lg mx-auto leading-relaxed font-sans">

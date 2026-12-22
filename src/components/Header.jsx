@@ -19,10 +19,10 @@ export default function Header({ currentPath }) {
     <header className="sticky top-0 z-40 bg-[#f4f3f0]/95 backdrop-blur-md border-b border-[#d9d7d2] transition-all">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-20 sm:h-22 flex items-center justify-between">
         
-        {/* Brand / Logo Elegante */}
+        {/* Brand / Logo Elegante: stile immagine di riferimento (Cormorant Garamond) */}
         <Link to="/" label="Home" className="flex items-center gap-2.5 group text-decoration-none py-2">
-          <span className="font-semibold text-lg sm:text-xl tracking-tight text-[#141414] uppercase">
-            Forma <span className="font-serif italic font-normal text-xl sm:text-2xl normal-case text-[#141414]">&amp; Luce</span>
+          <span className="font-serif text-2xl sm:text-[28px] font-normal tracking-[-0.01em] text-[#141414] leading-none">
+            Forma &amp; Luce
           </span>
           <span 
             className="w-1.5 h-1.5 rounded-full inline-block transition-transform duration-300 group-hover:scale-125"

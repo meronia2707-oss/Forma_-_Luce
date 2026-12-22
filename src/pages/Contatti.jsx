@@ -43,7 +43,7 @@ export default function Contatti() {
         <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-2">
           Richiesta informazioni &bull; Preventivi
         </p>
-        <h1 data-split className="font-serif text-3xl sm:text-5xl lg:text-6xl font-medium text-[#141414]">
+        <h1 data-split className="font-serif italic text-3xl sm:text-5xl lg:text-6xl font-normal text-[#141414]">
           Parla con l'artigiano.
         </h1>
         <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed font-sans">
@@ -57,7 +57,7 @@ export default function Contatti() {
         <div className="lg:col-span-5 space-y-8">
           
           <div className="border border-[#d9d7d2] p-8 bg-[#f4f3f0] interactive-card space-y-6">
-            <h2 className="font-serif text-2xl font-medium text-[#141414]">
+            <h2 className="font-serif italic text-2xl font-normal text-[#141414]">
               Riferimenti diretti.
             </h2>
 
@@ -126,7 +126,7 @@ export default function Contatti() {
         {/* Modulo di contatto */}
         <div className="lg:col-span-7">
           <div className="border border-[#141414] p-8 sm:p-12 bg-[#f4f3f0] interactive-card">
-            <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#141414] mb-2">
+            <h2 className="font-serif italic text-2xl sm:text-3xl font-normal text-[#141414] mb-2">
               Richiedi stima o sopralluogo.
             </h2>
             <p className="text-xs text-[#141414]/75 mb-8 leading-relaxed font-sans">

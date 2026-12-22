@@ -3,6 +3,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import MobileBar from './components/MobileBar';
 import CustomCursor from './components/CustomCursor';
+import IntroAnimation from './components/IntroAnimation';
 import { useLenis } from './hooks/useLenis';
 import Home from './pages/Home';
 import Lavori from './pages/Lavori';
@@ -132,6 +133,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#f4f3f0] text-[#141414]">
+      <IntroAnimation onComplete={() => { initTitles(); ScrollTrigger.refresh(); }} />
       <CustomCursor />
       <Header currentPath={currentPath} />
       
