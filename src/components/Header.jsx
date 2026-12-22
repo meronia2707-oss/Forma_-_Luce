@@ -20,15 +20,10 @@ export default function Header({ currentPath }) {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-20 sm:h-22 flex items-center justify-between">
         
         {/* Brand / Logo Elegante: stile immagine di riferimento (Cormorant Garamond) */}
-        <Link to="/" label="Home" className="flex items-center gap-2.5 group text-decoration-none py-2">
+        <Link to="/" label="Home" className="flex items-center group text-decoration-none py-2">
           <span className="font-serif text-2xl sm:text-[28px] font-normal tracking-[-0.01em] text-[#141414] leading-none">
             Forma &amp; Luce
           </span>
-          <span 
-            className="w-1.5 h-1.5 rounded-full inline-block transition-transform duration-300 group-hover:scale-125"
-            style={{ backgroundColor: 'var(--accent-yellow)' }}
-            aria-hidden="true"
-          />
         </Link>
 
         {/* Desktop Navigation con effetto hover elegante stile World Music Studio */}

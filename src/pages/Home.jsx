@@ -23,71 +23,48 @@ export default function Home() {
         </Suspense>
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+          <div className="space-y-8 sm:space-y-10">
             
-            {/* Testi Hero */}
-            <div className="lg:col-span-7 space-y-6">
-              
-              {/* Scritta piccola sopra (stile 'For commissions, collaborations...') */}
-              <p className="text-xs sm:text-sm text-[#141414]/60 font-normal tracking-wide">
-                Per ristrutturazioni, opere sartoriali e consulenze d'arredo.
-              </p>
+            {/* Scritta piccola sopra (stile 'For commissions, collaborations...') */}
+            <p className="text-xs sm:text-sm text-[#141414]/60 font-normal tracking-wide">
+              Per ristrutturazioni, opere sartoriali e consulenze d'arredo.
+            </p>
 
-              {/* Titoli grandi editoriali in corsivo Cormorant Garamond come da richiesta */}
-              <div className="space-y-1">
-                <span className="block font-serif italic text-3xl sm:text-5xl lg:text-6xl font-normal text-[#141414]/60 leading-[1.12]">
-                  Hai uno spazio in mente?
-                </span>
-                <h1 data-split className="font-serif italic text-4xl sm:text-6xl lg:text-7xl font-normal text-[#141414] leading-[1.05]">
-                  Diamo forma alla tua casa.
-                </h1>
-              </div>
+            {/* Titoli grandi editoriali a tutta larghezza in corsivo Cormorant Garamond */}
+            <div className="space-y-2 sm:space-y-4">
+              <span className="block font-serif italic text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-normal text-[#141414]/50 leading-[1.08]">
+                Hai uno spazio in mente?
+              </span>
+              <h1 data-split className="font-serif italic text-5xl sm:text-7xl md:text-8xl lg:text-[104px] font-normal text-[#141414] leading-[0.98] tracking-[-0.02em]">
+                Diamo forma alla tua casa.
+              </h1>
+            </div>
 
-              {/* SOTTO: Slogan secondario in sans pulito e raffinato */}
-              <div className="space-y-2 pt-1">
-                <p className="text-base sm:text-lg font-medium text-[#141414] leading-snug">
+            {/* SOTTO: Slogan secondario a tutta larghezza in sans pulito ed editoriale */}
+            <div className="pt-2 grid grid-cols-1 md:grid-cols-12 gap-6 items-baseline border-t border-[#d9d7d2]/60">
+              <div className="md:col-span-5">
+                <p className="text-lg sm:text-2xl font-medium text-[#141414] leading-snug">
                   Cartongesso, impianti elettrici e ristrutturazioni rapide.
                 </p>
-                <p className="text-xs sm:text-sm text-[#141414]/70 leading-relaxed max-w-xl">
+              </div>
+              <div className="md:col-span-7">
+                <p className="text-xs sm:text-sm text-[#141414]/75 leading-relaxed max-w-2xl font-sans">
                   Controsoffitti sartoriali, velette e gole LED a scomparsa totale. 
                   Un solo artigiano specializzato per la struttura e l'impiantistica tra Monza, Brianza e Milano.
                 </p>
               </div>
-
-              <div className="pt-3 flex flex-wrap items-center gap-4">
-                <Link to="/contatti" label="Contatti" className="btn btn--solid uppercase tracking-wider text-xs px-6 py-3">
-                  Richiedi preventivo
-                </Link>
-                <Link to="/lavori" label="Lavori" className="btn uppercase tracking-wider text-xs px-6 py-3 hover-underline-reveal">
-                  Guarda i lavori
-                </Link>
-              </div>
-
-              <div className="pt-2 text-[11px] font-mono text-[#141414]/50 flex items-center gap-2">
-                <span 
-                  className="w-1.5 h-1.5 rounded-full inline-block"
-                  style={{ backgroundColor: 'var(--accent-yellow)' }}
-                  aria-hidden="true"
-                />
-                <span>Sopralluoghi e preventivi trasparenti senza intermediari</span>
-              </div>
             </div>
 
-            {/* Foto Hero con Ondulazione (Effetto 17) */}
-            <div className="lg:col-span-5">
-              <div className="border border-[#141414]/25 p-2.5 bg-[#f4f3f0] interactive-card">
-                <RippleImage
-                  src="/images/parete_led_pietra.jpg"
-                  alt="Parete in pietra naturale con taglio luce LED verticale a Lesmo"
-                  aspectRatio="4 / 3"
-                  amp={0.005}
-                  className="w-full"
-                />
-                <div className="mt-3 px-1.5 flex items-baseline justify-between text-xs text-[#141414]/80">
-                  <span className="font-medium font-serif text-sm">Parete in pietra naturale e gola LED</span>
-                  <span className="text-[11px] font-mono text-[#141414]/50">Lesmo (MB)</span>
-                </div>
-              </div>
+            <div className="pt-2 flex flex-wrap items-center gap-5">
+              <Link to="/contatti" label="Contatti" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5">
+                Richiedi preventivo
+              </Link>
+              <Link to="/lavori" label="Lavori" className="btn uppercase tracking-wider text-xs px-8 py-3.5 hover-underline-reveal">
+                Guarda i lavori
+              </Link>
+              <span className="text-[11px] font-mono text-[#141414]/50 pl-1">
+                Sopralluoghi e preventivi trasparenti senza intermediari
+              </span>
             </div>
 
           </div>

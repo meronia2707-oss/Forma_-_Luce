@@ -102,7 +102,7 @@ export default function Lavori() {
           Portfolio realizzazioni
         </p>
         <h1 data-split className="font-serif italic text-3xl sm:text-5xl lg:text-6xl font-normal text-[#141414]">
-          Opere &amp; cantieri reali.
+          Lavori <span className="amp">&amp;</span> cantieri reali.
         </h1>
         <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed font-sans">
           Fotografie e dettagli costruttivi di lavorazioni eseguite tra Monza, Brianza e Milano. Nessun rendering o immagine di repertorio.
@@ -129,7 +129,7 @@ export default function Lavori() {
         </div>
       </header>
 
-      {/* Griglia Lavori con Effetto Hover Inset Clip-Path */}
+      {/* Griglia Lavori con Effetto Hover Inset Clip-Path e Onda d'Acqua */}
       <section aria-label="Galleria lavori">
         <div className="pgrid">
           {lavoriFiltrati.map((l) => (
@@ -143,15 +143,13 @@ export default function Lavori() {
               place={l.luogo}
               title={l.titolo}
             >
-              {l.ripple ? (
-                <RippleImage
-                  src={l.foto}
-                  alt={l.alt}
-                  aspectRatio="4 / 3"
-                  amp={0.005}
-                  className="w-full h-full"
-                />
-              ) : null}
+              <RippleImage
+                src={l.foto}
+                alt={l.alt}
+                aspectRatio="4 / 3"
+                amp={0.005}
+                className="w-full h-full"
+              />
             </ProjectCard>
           ))}
         </div>

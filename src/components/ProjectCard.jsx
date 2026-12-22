@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from './Link';
+import RippleImage from '../effects/RippleImage';
 import '../effects/project-cards.css';
 
 /**
@@ -25,11 +26,12 @@ export default function ProjectCard({
           {children ? (
             children
           ) : (
-            <img
+            <RippleImage
               src={src}
               alt={alt}
-              loading={priority ? 'eager' : 'lazy'}
-              decoding="async"
+              aspectRatio={aspectRatio}
+              amp={0.005}
+              className="w-full h-full"
             />
           )}
         </div>

@@ -8,15 +8,10 @@ export default function Footer() {
         
         {/* Col 1: Brand & Dati attività */}
         <div className="md:col-span-5 space-y-3">
-          <div className="flex items-center gap-2">
+          <div className="flex items-center">
             <span className="font-serif text-2xl font-normal tracking-[-0.01em] text-[#141414] leading-none">
               Forma &amp; Luce
             </span>
-            <span 
-              className="w-1.5 h-1.5 rounded-full inline-block"
-              style={{ backgroundColor: 'var(--accent-yellow)' }}
-              aria-hidden="true"
-            />
           </div>
           <p className="text-xs text-[#141414]/80 leading-relaxed max-w-sm">
             Cartongesso d'arredo, velette, gole luminose e impianti elettrici civili certificati.
