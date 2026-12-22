@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
+import ProjectCard from '../components/ProjectCard';
 import RippleImage from '../effects/RippleImage';
 import Link from '../components/Link';
 
@@ -128,55 +129,30 @@ export default function Lavori() {
         </div>
       </header>
 
-      {/* Griglia Lavori */}
+      {/* Griglia Lavori con Effetto Hover Inset Clip-Path */}
       <section aria-label="Galleria lavori">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10">
+        <div className="pgrid">
           {lavoriFiltrati.map((l) => (
-            <article 
+            <ProjectCard
               key={l.id}
-              className="border border-[#d9d7d2] p-4 flex flex-col justify-between bg-[#f4f3f0] interactive-card group"
+              to="/contatti"
+              src={l.foto}
+              alt={l.alt}
+              category={l.categoriaLabel}
+              year="2026"
+              place={l.luogo}
+              title={l.titolo}
             >
-              <div>
-                {/* Contenitore Foto */}
-                <div className="overflow-hidden aspect-[4/3] bg-[#d9d7d2] mb-5 relative image-zoom-container">
-                  {l.ripple ? (
-                    <RippleImage
-                      src={l.foto}
-                      alt={l.alt}
-                      aspectRatio="4 / 3"
-                      amp={0.005}
-                      className="w-full h-full"
-                    />
-                  ) : (
-                    <img
-                      src={l.foto}
-                      alt={l.alt}
-                      loading="lazy"
-                      className="w-full h-full object-cover"
-                    />
-                  )}
-                </div>
-
-                <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-[#141414]/60 block mb-1.5">
-                  {l.categoriaLabel}
-                </span>
-
-                <h2 className="font-serif text-lg font-medium text-[#141414] leading-snug group-hover:text-[#141414] transition-colors">
-                  {l.titolo}
-                </h2>
-
-                <p className="text-xs text-[#141414]/75 mt-2.5 leading-relaxed font-sans">
-                  {l.desc}
-                </p>
-              </div>
-
-              <div className="mt-5 pt-3.5 border-t border-[#d9d7d2]/70 text-[11px] font-mono text-[#141414]/50 flex items-center justify-between">
-                <span>{l.luogo}</span>
-                {l.tipo === 'placeholder' && (
-                  <span className="text-[10px] uppercase font-mono text-[#141414]/40">[Foto TODO]</span>
-                )}
-              </div>
-            </article>
+              {l.ripple ? (
+                <RippleImage
+                  src={l.foto}
+                  alt={l.alt}
+                  aspectRatio="4 / 3"
+                  amp={0.005}
+                  className="w-full h-full"
+                />
+              ) : null}
+            </ProjectCard>
           ))}
         </div>
       </section>

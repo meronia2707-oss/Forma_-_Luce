@@ -1,5 +1,6 @@
 import React, { lazy, Suspense } from 'react';
 import Link from '../components/Link';
+import ProjectCard from '../components/ProjectCard';
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import RippleImage from '../effects/RippleImage';
 
@@ -109,90 +110,26 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10">
-          
-          {/* Lavoro 1 */}
-          <article className="border border-[#d9d7d2] p-4 flex flex-col justify-between bg-[#f4f3f0] interactive-card group">
-            <div>
-              <div className="overflow-hidden aspect-[4/3] bg-[#d9d7d2] mb-5 image-zoom-container">
-                <img
-                  src="/images/parete_led_pietra.jpg"
-                  alt="Parete in pietra con gola luminosa LED a Lesmo"
-                  loading="lazy"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-[#141414]/60 block mb-1.5">
-                Cartongesso &bull; Luce LED
-              </span>
-              <h3 className="font-serif text-lg font-medium text-[#141414] leading-snug">
-                Gola luminosa radente su pietra a spacco
-              </h3>
-              <p className="text-xs text-[#141414]/75 mt-2.5 leading-relaxed">
-                Taglio di luce verticale integrato a raso per esaltare la consistenza materica della roccia all'ingresso.
-              </p>
-            </div>
-            <div className="mt-5 pt-3.5 border-t border-[#d9d7d2]/70 text-[11px] font-mono text-[#141414]/50 flex items-center justify-between">
-              <span>Lesmo (MB)</span>
-              <span className="text-[#141414]/40 font-mono text-[10px] uppercase">Completato</span>
-            </div>
-          </article>
+        <div className="pgrid">
+          <ProjectCard
+            to="/lavori"
+            src="/images/parete_led_pietra.jpg"
+            alt="Parete in pietra con gola luminosa LED a Lesmo"
+            category="Cartongesso &bull; Luce LED"
+            year="2026"
+            place="Lesmo (MB)"
+            title="Gola luminosa radente su pietra a spacco"
+          />
 
-          {/* Lavoro 2 */}
-          <article className="border border-[#d9d7d2] p-4 flex flex-col justify-between bg-[#f4f3f0] interactive-card group">
-            <div>
-              <div className="overflow-hidden aspect-[4/3] bg-[#d9d7d2] mb-5 image-zoom-container">
-                <img
-                  src="/images/mansarda_cartongesso.jpg"
-                  alt="Controsoffitto mansarda con tagli LED inclinati a Monza"
-                  loading="lazy"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-[#141414]/60 block mb-1.5">
-                Cartongesso &bull; Impianti
-              </span>
-              <h3 className="font-serif text-lg font-medium text-[#141414] leading-snug">
-                Riqualificazione sottotetto e tagli luce inclinati
-              </h3>
-              <p className="text-xs text-[#141414]/75 mt-2.5 leading-relaxed">
-                Falde del tetto sagomate con profili LED a filo muro, bocchette filomuro e boiserie acustica coordinata.
-              </p>
-            </div>
-            <div className="mt-5 pt-3.5 border-t border-[#d9d7d2]/70 text-[11px] font-mono text-[#141414]/50 flex items-center justify-between">
-              <span>Monza (MB)</span>
-              <span className="text-[#141414]/40 font-mono text-[10px] uppercase">Completato</span>
-            </div>
-          </article>
-
-          {/* Lavoro 3 */}
-          <article className="border border-[#d9d7d2] p-4 flex flex-col justify-between bg-[#f4f3f0] interactive-card group">
-            <div>
-              <div className="overflow-hidden aspect-[4/3] bg-[#d9d7d2] mb-5 image-zoom-container">
-                {/* TODO: Inserire foto reale controsoffitto open space */}
-                <img
-                  src="/images/placeholder_controsoffitto.svg"
-                  alt="Controsoffitto open space e veletta perimetrale"
-                  loading="lazy"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <span className="text-[10px] font-mono uppercase tracking-[0.18em] text-[#141414]/60 block mb-1.5">
-                Cartongesso d'arredo
-              </span>
-              <h3 className="font-serif text-lg font-medium text-[#141414] leading-snug">
-                Controsoffitto open space con veletta perimetrale
-              </h3>
-              <p className="text-xs text-[#141414]/75 mt-2.5 leading-relaxed">
-                Ribassamento geometrico per alloggiare illuminazione indiretta soffusa e isolare termicamente il living.
-              </p>
-            </div>
-            <div className="mt-5 pt-3.5 border-t border-[#d9d7d2]/70 text-[11px] font-mono text-[#141414]/50 flex items-center justify-between">
-              <span>Brianza (MB)</span>
-              <span className="text-[#141414]/40 font-mono text-[10px] uppercase">In cantiere</span>
-            </div>
-          </article>
-
+          <ProjectCard
+            to="/lavori"
+            src="/images/mansarda_cartongesso.jpg"
+            alt="Controsoffitto mansarda con tagli LED inclinati a Monza"
+            category="Cartongesso &bull; Impianti"
+            year="2026"
+            place="Monza (MB)"
+            title="Riqualificazione sottotetto e tagli luce inclinati"
+          />
         </div>
       </section>
 
