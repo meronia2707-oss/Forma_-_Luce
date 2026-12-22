@@ -122,7 +122,7 @@ export function initButtons(selector = '.btn') {
 /* ------------------------------------------------------------------ */
 const PT_KEY = 'pt-next';
 
-export function coverPanel(label = '', duration = 0.6) {
+export function coverPanel(label = '', duration = 0.8) {
   const panel = document.querySelector('.pt');
   if (!panel) return Promise.resolve();
   const text = panel.querySelector('.pt__label');
@@ -131,12 +131,12 @@ export function coverPanel(label = '', duration = 0.6) {
     gsap.fromTo(
       panel,
       { y: 0, yPercent: 100 },
-      { yPercent: 0, duration, ease: 'expo.inOut', onComplete: resolve }
+      { yPercent: 0, duration, ease: 'power3.inOut', onComplete: resolve }
     );
   });
 }
 
-export function revealPanel(duration = 0.7, delay = 0.1) {
+export function revealPanel(duration = 0.85, delay = 0.08) {
   const panel = document.querySelector('.pt');
   if (!panel) return Promise.resolve();
   document.documentElement.classList.remove('pt-enter');
@@ -144,7 +144,7 @@ export function revealPanel(duration = 0.7, delay = 0.1) {
     gsap.fromTo(
       panel,
       { y: 0, yPercent: 0 },
-      { yPercent: -100, duration, delay, ease: 'expo.inOut', onComplete: resolve }
+      { yPercent: -100, duration, delay, ease: 'power3.inOut', onComplete: resolve }
     );
   });
 }

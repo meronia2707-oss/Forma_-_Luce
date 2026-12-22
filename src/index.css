@@ -2,20 +2,19 @@
 @import '@fontsource/plus-jakarta-sans/500.css';
 @import '@fontsource/plus-jakarta-sans/600.css';
 @import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/playfair-display/400.css';
+@import '@fontsource/playfair-display/400-italic.css';
+@import '@fontsource/playfair-display/500.css';
+@import '@fontsource/playfair-display/500-italic.css';
+@import '@fontsource/playfair-display/600.css';
+@import '@fontsource/playfair-display/600-italic.css';
+@import '@fontsource/playfair-display/700.css';
+@import '@fontsource/playfair-display/700-italic.css';
 @import '@fontsource/cormorant-garamond/300.css';
 @import '@fontsource/cormorant-garamond/300-italic.css';
 @import '@fontsource/cormorant-garamond/400.css';
-@import '@fontsource/cormorant-garamond/400-italic.css';
 @import '@fontsource/cormorant-garamond/500.css';
-@import '@fontsource/cormorant-garamond/500-italic.css';
 @import '@fontsource/cormorant-garamond/600.css';
-@import '@fontsource/cormorant-garamond/600-italic.css';
-@import '@fontsource/cormorant-garamond/700.css';
-@import '@fontsource/cormorant-garamond/700-italic.css';
-@import '@fontsource/playfair-display/400.css';
-@import '@fontsource/playfair-display/500.css';
-@import '@fontsource/playfair-display/600.css';
-@import '@fontsource/playfair-display/700.css';
 @import './effects/effects.css';
 
 @tailwind base;
@@ -38,20 +37,20 @@
     -moz-osx-font-smoothing: grayscale;
   }
 
-  /* Titoli con Cormorant Garamond: i titoli grossi (h1, h2) in corsivo elegante come da richiesta */
+  /* Titoli grandi in Playfair Display corsivo: contrasto alto, lettere 'p' e 'g' perfettamente chiuse ed eleganti */
   h1, h2 {
     color: var(--ink);
-    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
     font-style: italic;
-    font-weight: 400;
+    font-weight: 500;
     line-height: 1.08;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.015em;
   }
 
   /* I titoli minori (h3, h4) e le parole piccole restano normali (non in corsivo) */
   h3, h4 {
     color: var(--ink);
-    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
     font-style: normal;
     font-weight: 500;
     line-height: 1.2;
@@ -122,24 +121,8 @@ html.lenis, html.lenis body {
 }
 
 /* ============================================================
-   Nascondi il Cursore OS di Default solo quando Custom Cursor è Attivo
+   Cursore di sistema standard (freccina classica)
    ============================================================ */
-@media (hover: hover) and (pointer: fine) {
-  html.has-custom-cursor,
-  html.has-custom-cursor body,
-  html.has-custom-cursor a,
-  html.has-custom-cursor button,
-  html.has-custom-cursor [role="button"],
-  html.has-custom-cursor input,
-  html.has-custom-cursor select,
-  html.has-custom-cursor textarea,
-  html.has-custom-cursor .cursor-pointer,
-  html.has-custom-cursor .interactive-card,
-  html.has-custom-cursor [data-ba],
-  html.has-custom-cursor .btn {
-    cursor: none !important;
-  }
-}
 
 /* Skip link per accessibilità WCAG 2.2 */
 .skip-link {

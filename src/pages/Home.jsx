@@ -110,32 +110,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ─── 3. SLIDER PRIMA / DOPO ─── */}
-      <section className="max-w-4xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-10">
-          <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
-            Confronto fotografico
-          </p>
-          <h2 data-split className="font-serif italic text-3xl sm:text-5xl font-normal text-[#141414]">
-            Dalla struttura alla luce finita.
-          </h2>
-          <p className="text-xs sm:text-sm text-[#141414]/70 mt-2.5 max-w-md mx-auto">
-            Trascina il cursore orizzontale per osservare il passaggio dal grezzo dell'orditura alla rasatura complanare con luce accesa.
-          </p>
-        </div>
-
-        <div className="border border-[#141414]/25 p-2.5 bg-[#f4f3f0] interactive-card">
-          <BeforeAfterSlider
-            beforeSrc="/images/prima_cantiere.svg"
-            beforeAlt="Parete allo stato grezzo prima dell'intervento"
-            afterSrc="/images/parete_led_pietra.jpg"
-            afterAlt="Parete con pietra naturale e gola LED radente ultimata"
-            beforeTag="Grezzo"
-            afterTag="Finito"
-            aspectRatio="4 / 3"
-          />
-        </div>
-      </section>
+      {/* ─── 3. I DUE MESTIERI ─── */}
 
       {/* ─── 4. I DUE MESTIERI ─── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6">
@@ -158,7 +133,7 @@ export default function Home() {
               <div className="border border-[#d9d7d2] p-6 bg-[#f4f3f0] interactive-card">
                 <span className="text-[10px] font-mono uppercase tracking-widest text-[#141414]/50 block mb-1">Disciplina A</span>
                 <h3 className="font-serif text-xl font-medium text-[#141414] mb-1.5">
-                  Cartongesso d'arredo &amp; rasatura Q4
+                  Cartongesso d'arredo e rasatura Q4
                 </h3>
                 <p className="text-xs sm:text-sm text-[#141414]/80 leading-relaxed">
                   Pareti divisorie ad alto potere fonoisolante, controsoffitti sagomati, velette e gole luminose complanari senza la minima giunzione visibile.
@@ -168,7 +143,7 @@ export default function Home() {
               <div className="border border-[#d9d7d2] p-6 bg-[#f4f3f0] interactive-card">
                 <span className="text-[10px] font-mono uppercase tracking-widest text-[#141414]/50 block mb-1">Disciplina B</span>
                 <h3 className="font-serif text-xl font-medium text-[#141414] mb-1.5">
-                  Impianti elettrici civili &amp; illuminazione LED
+                  Impianti elettrici civili e illuminazione LED
                 </h3>
                 <p className="text-xs sm:text-sm text-[#141414]/80 leading-relaxed">
                   Impianti civili a norma, allacciamento strip LED professionali a 24V, dimmerazione domotica e quadri elettrici con dichiarazione di conformità.

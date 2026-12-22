@@ -193,9 +193,9 @@ export default function Contatti() {
                     onChange={(e) => setFormData({ ...formData, servizio: e.target.value })}
                     className="w-full px-4 py-3 text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
                   >
-                    <option value="cartongesso-luce">Cartongesso d'arredo &amp; Gole LED</option>
+                    <option value="cartongesso-luce">Cartongesso d'arredo e Gole LED</option>
                     <option value="cartongesso">Solo opere in cartongesso</option>
-                    <option value="impianto-elettrico">Impianto elettrico &amp; corpi illuminanti</option>
+                    <option value="impianto-elettrico">Impianto elettrico e corpi illuminanti</option>
                     <option value="ristrutturazione">Ristrutturazione rapida</option>
                   </select>
                 </div>

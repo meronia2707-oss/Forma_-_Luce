@@ -102,7 +102,7 @@ export default function Lavori() {
           Portfolio realizzazioni
         </p>
         <h1 data-split className="font-serif italic text-3xl sm:text-5xl lg:text-6xl font-normal text-[#141414]">
-          Lavori <span className="amp">&amp;</span> cantieri reali.
+          Lavori e cantieri reali.
         </h1>
         <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed font-sans">
           Fotografie e dettagli costruttivi di lavorazioni eseguite tra Monza, Brianza e Milano. Nessun rendering o immagine di repertorio.
@@ -152,31 +152,6 @@ export default function Lavori() {
               />
             </ProjectCard>
           ))}
-        </div>
-      </section>
-
-      {/* Sezione Slider Prima / Dopo */}
-      <section className="border-t border-[#d9d7d2] pt-16">
-        <div className="max-w-3xl mx-auto text-center mb-10">
-          <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
-            Confronto fotografico
-          </p>
-          <h2 data-split className="font-serif text-3xl sm:text-4xl font-medium text-[#141414]">
-            Dalla struttura al risultato finito.
-          </h2>
-          <p className="text-xs sm:text-sm text-[#141414]/70 mt-2.5 font-sans">
-            La pulizia del taglio, la rasatura a regola d'arte e l'allineamento dei profili LED definiscono il pregio finale.
-          </p>
-        </div>
-
-        <div className="max-w-3xl mx-auto border border-[#141414]/25 p-2.5 bg-[#f4f3f0] interactive-card">
-          <BeforeAfterSlider
-            beforeSrc="/images/prima_cantiere.svg"
-            beforeAlt="Stato grezzo cantiere"
-            afterSrc="/images/parete_led_pietra.jpg"
-            afterAlt="Parete pietra e gola LED completata"
-            aspectRatio="4 / 3"
-          />
         </div>
       </section>
 
