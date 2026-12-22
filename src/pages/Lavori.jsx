@@ -135,7 +135,7 @@ export default function Lavori() {
           {lavoriFiltrati.map((l) => (
             <ProjectCard
               key={l.id}
-              to="/contatti"
+              to="/preventivo"
               src={l.foto}
               alt={l.alt}
               category={l.categoriaLabel}
@@ -167,7 +167,7 @@ export default function Lavori() {
           Invia foto o misure per ricevere una stima preliminare e concordare un sopralluogo tecnico senza impegno.
         </p>
         <div className="mt-7 flex justify-center">
-          <Link to="/contatti" label="Contatti" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5">
+          <Link to="/preventivo" label="Preventivo" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5">
             Richiedi preventivo gratuito
           </Link>
         </div>

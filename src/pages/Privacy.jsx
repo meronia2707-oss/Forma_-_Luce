@@ -51,7 +51,26 @@ export default function Privacy() {
 
         <section className="space-y-3">
           <h2 className="text-base font-semibold text-[#141414]">
-            3. Cookie e strumenti di tracciamento
+            3. Modulo preventivo e trasmissione tramite Web3Forms
+          </h2>
+          <p>
+            Attraverso il modulo guidato di richiesta preventivo (pagina <code>/preventivo</code>) vengono raccolti i seguenti dati forniti volontariamente dall'utente:
+          </p>
+          <ul className="list-disc pl-5 space-y-1.5 text-xs text-[#141414]/80">
+            <li><strong>Dati di contatto</strong>: nome e cognome, indirizzo email, recapito telefonico.</li>
+            <li><strong>Dati dell'immobile e dell'opera</strong>: comune dell'intervento, tipologia immobile, stato dei locali, dettagli tecnici (cartongesso, velette, impianti elettrici, metrature indicative e tempistiche desiderate).</li>
+          </ul>
+          <p>
+            <strong>Scopo del trattamento</strong>: i dati sono utilizzati esclusivamente per formulare il computo preliminare, verificare la fattibilità tecnica e ricontattare l'interessato per fissare il sopralluogo gratuito.
+          </p>
+          <p>
+            <strong>Servizio Web3Forms</strong>: la trasmissione del messaggio avviene tramite il servizio di inoltro API <strong>Web3Forms</strong> in modalità cifrata (HTTPS) direttamente verso la casella di posta dell'artigiano (<code>[EMAIL]</code>). Web3Forms opera unicamente quale tramite tecnico per la consegna dell'email e non cede i dati a terzi né li impiega per scopi pubblicitari.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h2 className="text-base font-semibold text-[#141414]">
+            4. Cookie e strumenti di tracciamento
           </h2>
           <p>
             Questo sito web è progettato secondo principi di riservatezza e leggerezza:
@@ -65,7 +84,7 @@ export default function Privacy() {
 
         <section className="space-y-3">
           <h2 className="text-base font-semibold text-[#141414]">
-            4. Base giuridica e conservazione dei dati
+            5. Base giuridica e conservazione dei dati
           </h2>
           <p>
             La base giuridica del trattamento è costituita dall'esecuzione di misure precontrattuali o contrattuali adottate su richiesta dell'interessato (art. 6, par. 1, lett. b GDPR).
@@ -77,7 +96,7 @@ export default function Privacy() {
 
         <section className="space-y-3">
           <h2 className="text-base font-semibold text-[#141414]">
-            5. Diritti dell'interessato
+            6. Diritti dell'interessato
           </h2>
           <p>
             In ogni momento l'utente può esercitare i propri diritti ai sensi degli artt. 15 e seguenti del GDPR, tra cui il diritto di accedere ai propri dati, richiederne la rettifica, la cancellazione o la limitazione del trattamento, inviando una comunicazione scritta a <a href="mailto:[EMAIL]" className="underline font-medium text-[#141414]">[EMAIL]</a>.

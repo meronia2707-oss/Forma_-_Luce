@@ -56,8 +56,8 @@ export default function Header({ currentPath }) {
             345 220 1831
           </a>
           <Link
-            to="/contatti"
-            label="Contatti"
+            to="/preventivo"
+            label="Preventivo"
             className="btn btn--solid text-xs py-2 px-5 tracking-wider uppercase"
           >
             Richiedi preventivo
@@ -98,8 +98,8 @@ export default function Header({ currentPath }) {
           </nav>
           <div className="pt-2 flex flex-col gap-3">
             <Link
-              to="/contatti"
-              label="Contatti"
+              to="/preventivo"
+              label="Preventivo"
               onClick={handleNavClick}
               className="btn btn--solid w-full text-center py-3 text-xs uppercase tracking-wider"
             >

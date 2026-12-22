@@ -56,7 +56,7 @@ export default function Home() {
             </div>
 
             <div className="pt-2 flex flex-wrap items-center gap-5">
-              <Link to="/contatti" label="Contatti" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5">
+              <Link to="/preventivo" label="Preventivo" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5">
                 Richiedi preventivo
               </Link>
               <Link to="/lavori" label="Lavori" className="btn uppercase tracking-wider text-xs px-8 py-3.5 hover-underline-reveal">
@@ -223,7 +223,7 @@ export default function Home() {
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/contatti" label="Contatti" className="btn btn--solid w-full sm:w-auto uppercase tracking-wider text-xs px-8 py-3.5">
+            <Link to="/preventivo" label="Preventivo" className="btn btn--solid w-full sm:w-auto uppercase tracking-wider text-xs px-8 py-3.5">
               Richiedi preventivo
             </Link>
             <a

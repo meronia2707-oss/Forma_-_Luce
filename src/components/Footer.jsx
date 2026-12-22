@@ -33,7 +33,8 @@ export default function Footer() {
             <li><Link to="/" label="Home" className="text-[#141414]/80 hover:text-[#141414]">Home</Link></li>
             <li><Link to="/lavori" label="Lavori" className="text-[#141414]/80 hover:text-[#141414]">Lavori realizzati</Link></li>
             <li><Link to="/servizi" label="Servizi" className="text-[#141414]/80 hover:text-[#141414]">Servizi e opere</Link></li>
-            <li><Link to="/contatti" label="Contatti" className="text-[#141414]/80 hover:text-[#141414]">Contatti e preventivi</Link></li>
+            <li><Link to="/preventivo" label="Preventivo" className="text-[#141414]/80 hover:text-[#141414]">Richiedi preventivo</Link></li>
+            <li><Link to="/contatti" label="Contatti" className="text-[#141414]/80 hover:text-[#141414]">Contatti diretti</Link></li>
             <li><Link to="/privacy" label="Privacy" className="text-[#141414]/80 hover:text-[#141414]">Informativa privacy</Link></li>
           </ul>
         </div>

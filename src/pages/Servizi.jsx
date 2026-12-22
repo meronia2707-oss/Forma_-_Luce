@@ -163,7 +163,7 @@ export default function Servizi() {
           Sopralluogo gratuito per rilevare quote e predisposizioni tecniche prima di formulare qualsiasi cifra.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-          <Link to="/contatti" label="Contatti" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5">
+          <Link to="/preventivo" label="Preventivo" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5">
             Richiedi sopralluogo tecnico
           </Link>
           <a

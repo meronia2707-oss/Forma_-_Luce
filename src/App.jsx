@@ -8,6 +8,7 @@ import Home from './pages/Home';
 import Lavori from './pages/Lavori';
 import Servizi from './pages/Servizi';
 import Contatti from './pages/Contatti';
+import Preventivo from './pages/Preventivo';
 import Privacy from './pages/Privacy';
 import NotFound from './pages/NotFound';
 import { 
@@ -34,6 +35,7 @@ export default function App() {
       '/lavori': 'Lavori Realizzati | Forma & Luce - Cartongesso e Impianti Elettrici',
       '/servizi': 'Servizi e Opere | Cartongesso d\'Arredo & Impianti Elettrici - Forma & Luce',
       '/contatti': 'Contatti & Preventivi | Forma & Luce - Monza, Brianza e Milano',
+      '/preventivo': 'Richiesta Preventivo | Forma & Luce - Cartongesso e Impianti Elettrici',
       '/privacy': 'Informativa sulla Privacy | Forma & Luce',
     };
 
@@ -42,6 +44,7 @@ export default function App() {
       '/lavori': 'Fotografie di cantieri reali realizzati tra Monza, Brianza e Milano: pareti in pietra naturale, sottotetti sagomati, gole LED e tagli di luce.',
       '/servizi': 'Controsoffitti, velette, gole luminose e impianti elettrici a norma. Un unico artigiano per cartongesso e allacciamenti certificati.',
       '/contatti': 'Richiedi un sopralluogo tecnico o preventivo gratuito a Monza, Lesmo, Vimercate e Milano. Contatto diretto telefonico e WhatsApp.',
+      '/preventivo': 'Compila la richiesta di preventivo guidata per opere in cartongesso, velette LED e impianti elettrici certificati tra Monza, Brianza e Milano.',
       '/privacy': 'Informativa sul trattamento dei dati personali del sito web Forma & Luce ai sensi del Regolamento UE 2016/679 (GDPR).',
     };
 
@@ -123,6 +126,8 @@ export default function App() {
         return <Servizi />;
       case '/contatti':
         return <Contatti />;
+      case '/preventivo':
+        return <Preventivo />;
       case '/privacy':
         return <Privacy />;
       default:
