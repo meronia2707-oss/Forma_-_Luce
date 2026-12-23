@@ -58,8 +58,11 @@ export default function Preventivo() {
 
   const scelta = (etichetta, nome, opzioni) => (
     <label className="block text-xs font-semibold uppercase tracking-wider text-[#141414] font-sans">
-      {etichetta}
-      <select className={campo} name={nome} defaultValue={opzioni[0]}>
+      {etichetta.endsWith("*") ? etichetta : `${etichetta} *`}
+      <select className={campo} name={nome} defaultValue="" required>
+        <option value="" disabled>
+          Scegli
+        </option>
         {opzioni.map((o) => (
           <option key={o} value={o}>
             {o}
@@ -210,7 +213,7 @@ export default function Preventivo() {
                   onChange={(e) => setTipo(e.target.value)}
                 >
                   <option value="" disabled>
-                    Seleziona tipologia di opera
+                    Scegli
                   </option>
                   <option value="Cartongesso">Cartongesso</option>
                   <option value="Impianto elettrico">Impianto elettrico</option>
@@ -313,10 +316,11 @@ export default function Preventivo() {
                 </div>
               )}
 
-              {scelta("Quando vorresti iniziare i lavori?", "tempistiche", [
-                "Il prima possibile",
-                "Entro 1-3 mesi",
-                "Non ho fretta",
+              {scelta("Quando vorresti iniziare?", "tempistiche", [
+                "Entro 2 settimane",
+                "Entro un mese",
+                "Tra 1 e 3 mesi",
+                "Più avanti, sto solo valutando",
               ])}
 
               <label className="block text-xs font-semibold uppercase tracking-wider text-[#141414] font-sans">

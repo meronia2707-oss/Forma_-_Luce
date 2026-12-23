@@ -2,6 +2,7 @@ import React, { lazy, Suspense } from 'react';
 import Link from '../components/Link';
 import ProjectCard from '../components/ProjectCard';
 import BeforeAfterSlider from '../components/BeforeAfterSlider';
+import AccendiStanza from '../components/AccendiStanza';
 import RippleImage from '../effects/RippleImage';
 
 const DustParticles = lazy(() => import('../effects/DustParticles'));
@@ -27,7 +28,7 @@ export default function Home() {
             
             {/* Scritta piccola sopra (stile 'For commissions, collaborations...') */}
             <p className="text-xs sm:text-sm text-[#141414]/60 font-normal tracking-wide">
-              Per ristrutturazioni, opere sartoriali e consulenze d'arredo.
+              Per ristrutturazioni e lavori su misura.
             </p>
 
             {/* Titoli grandi editoriali a tutta larghezza in corsivo Cormorant Garamond */}
@@ -49,7 +50,7 @@ export default function Home() {
               </div>
               <div className="md:col-span-7">
                 <p className="text-xs sm:text-sm text-[#141414]/75 leading-relaxed max-w-2xl font-sans">
-                  Controsoffitti sartoriali, velette e gole LED a scomparsa totale. 
+                  Controsoffitti su misura, velette e gole LED a scomparsa totale. 
                   Un solo artigiano specializzato per la struttura e l'impiantistica tra Monza, Brianza e Milano.
                 </p>
               </div>
@@ -110,9 +111,35 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ─── 3. I DUE MESTIERI ─── */}
+      {/* ─── 3. ESPERIENZA IMMERSIVA: ACCENDI LA STANZA (SCROLL-DRIVEN) ─── */}
+      <AccendiStanza />
 
-      {/* ─── 4. I DUE MESTIERI ─── */}
+      {/* ─── 4. SLIDER PRIMA / DOPO ─── */}
+      <section className="max-w-4xl mx-auto px-4 sm:px-6">
+        <div className="text-center mb-10">
+          <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
+            Confronto fotografico
+          </p>
+          <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
+            Dalla struttura alla luce finita.
+          </h2>
+          <p className="text-xs sm:text-sm text-[#141414]/70 mt-2.5 max-w-md mx-auto">
+            Trascina il cursore orizzontale per osservare il passaggio dal grezzo dell'orditura alla rasatura complanare con luce accesa.
+          </p>
+        </div>
+
+        <div className="border border-[#141414]/25 p-2.5 bg-[#f4f3f0] interactive-card">
+          <BeforeAfterSlider
+            beforeSrc="/images/prima_cantiere.svg"
+            beforeAlt="Parete allo stato grezzo prima dell'intervento"
+            afterSrc="/images/parete_led_pietra.jpg"
+            afterAlt="Parete con pietra naturale e gola LED radente ultimata"
+            beforeTag="Grezzo"
+            afterTag="Finito"
+            aspectRatio="4 / 3"
+          />
+        </div>
+      </section>
       <section className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="border-t border-b border-[#d9d7d2] py-16">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
