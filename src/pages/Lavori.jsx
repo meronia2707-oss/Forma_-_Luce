@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
-import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import ProjectCard from '../components/ProjectCard';
-import RippleImage from '../effects/RippleImage';
 import Link from '../components/Link';
 
 export default function Lavori() {
@@ -22,76 +20,87 @@ export default function Lavori() {
       titolo: 'Riqualificazione sottotetto e tagli LED inclinati',
       desc: 'Controsoffitto sagomato sulle falde del tetto con profili LED a filo, bocchette filomuro e boiserie acustica.',
       luogo: 'Monza (MB)',
-      tipo: 'reale',
       foto: '/images/mansarda_cartongesso.jpg',
       alt: 'Controsoffitto mansarda con tagli LED inclinati a Monza',
-      ripple: true, // Foto 2 con ondulazione (Effetto 17)
     },
     {
       id: 'pietra-lesmo',
       categoria: 'entrambi',
       categoriaLabel: 'Cartongesso & Luce',
       titolo: 'Parete in pietra naturale e gola LED verticale',
-      desc: 'Taglio di luce verticale radente per evidenziare le venature materiche della roccia all\'ingresso.',
+      desc: 'Taglio di luce verticale radente per evidenziare le venature materiche della roccia viva all\'ingresso.',
       luogo: 'Lesmo (MB)',
-      tipo: 'reale',
       foto: '/images/parete_led_pietra.jpg',
       alt: 'Parete in pietra con gola luminosa LED a Lesmo',
-      ripple: true, // Foto 3 con ondulazione (Effetto 17 - limite 3 rispettato)
     },
     {
-      id: 'controsoffitto-living',
-      categoria: 'cartongesso',
-      categoriaLabel: 'Cartongesso d\'arredo',
-      titolo: 'Controsoffitto open space e veletta perimetrale',
-      desc: 'Ribassamento geometrico con alloggiamento per strip LED indiretta e isolamento acustico del solaio.',
-      luogo: 'Vimercate (MB)',
-      tipo: 'placeholder',
-      foto: '/images/placeholder_controsoffitto.svg',
-      alt: 'Controsoffitto open space e veletta perimetrale',
-      ripple: false,
-    },
-    {
-      id: 'nicchia-salone',
-      categoria: 'cartongesso',
-      categoriaLabel: 'Cartongesso d\'arredo',
-      titolo: 'Nicchia a parete retroilluminata',
-      desc: 'Struttura monolitica in cartongesso rasata a filo muro con vani espositivi e luce d\'atmosfera calda.',
-      luogo: 'Arcore (MB)',
-      tipo: 'placeholder',
-      foto: '/images/placeholder_nicchia.svg',
-      alt: 'Nicchia d\'arredo retroilluminata',
-      ripple: false,
-    },
-    {
-      id: 'quadro-elettrico',
-      categoria: 'impianti',
-      categoriaLabel: 'Impianti elettrici',
-      titolo: 'Rifacimento quadro elettrico e linee dedicate',
-      desc: 'Sostituzione centralino, sezionamento linee cucina e climatizzazione, scaricatori di sovratensione.',
-      luogo: 'Desio (MB)',
-      tipo: 'placeholder',
-      foto: '/images/placeholder_quadro.svg',
-      alt: 'Quadro elettrico civile certificato',
-      ripple: false,
-    },
-    {
-      id: 'illuminazione-binario',
+      id: 'gradinata-led-esterni',
       categoria: 'impianti',
       categoriaLabel: 'Illuminazione architetturale',
-      titolo: 'Impianto faretti e binario a incasso',
-      desc: 'Posa canali elettrificati integrati nel controsoffitto con proiettori orientabili ad alta resa cromatica.',
+      titolo: 'Gradinata d\'ingresso e segnapasso LED a raso',
+      desc: 'Posa e allacciamento faretti da incasso calpestabili nei gradini esterni per un effetto sospeso e guida visiva in notturna.',
+      luogo: 'Arcore (MB)',
+      foto: '/images/gradinata_led_esterni.jpg',
+      alt: 'Gradinata villa illuminata con segnapasso LED incassati ad Arcore',
+    },
+    {
+      id: 'villa-esterni-notturna',
+      categoria: 'impianti',
+      categoriaLabel: 'Illuminotecnica esterna',
+      titolo: 'Illuminazione architetturale facciata e vialetto villa',
+      desc: 'Studio illuminotecnico per esterni con fasci radenti sulla facciata, valorizzazione del verde e linea segnapasso coordinata.',
+      luogo: 'Arcore (MB)',
+      foto: '/images/villa_esterni_notturna.jpg',
+      alt: 'Illuminazione notturna facciata villa e viale d\'accesso ad Arcore',
+    },
+    {
+      id: 'camera-mansarda-testiera',
+      categoria: 'cartongesso',
+      categoriaLabel: 'Cartongesso d\'arredo',
+      titolo: 'Testiera letto divisoria in cartongesso e sospensioni',
+      desc: 'Struttura autoportante rasata a gesso con veletta luminosa superiore e discesa di lampade tubolari integrate sui comodini.',
+      luogo: 'Desio (MB)',
+      foto: '/images/camera_mansarda_testiera.jpg',
+      alt: 'Testiera letto in cartongesso con veletta LED e lampade a sospensione a Desio',
+    },
+    {
+      id: 'sala-pranzo-taglio-led',
+      categoria: 'entrambi',
+      categoriaLabel: 'Cartongesso & Luce',
+      titolo: 'Taglio di luce lineare LED a scomparsa e applique a raso',
+      desc: 'Profilo perimetrale incassato complanare nel controsoffitto e punti luce a parete con applique a bi-emissione calibrata.',
+      luogo: 'Vimercate (MB)',
+      foto: '/images/sala_pranzo_taglio_led.jpg',
+      alt: 'Sala da pranzo con profilo LED lineare incassato e applique a Vimercate',
+    },
+    {
+      id: 'corridoio-veletta-faretti',
+      categoria: 'cartongesso',
+      categoriaLabel: 'Cartongesso d\'arredo',
+      titolo: 'Veletta ribassata con faretti LED orientabili radenti',
+      desc: 'Ribassamento geometrico d\'ingresso con alloggiamento faretti a cono di luce radente per valorizzare quadri e finiture materiche.',
       luogo: 'Lissone (MB)',
-      tipo: 'placeholder',
-      foto: '/images/placeholder_illuminazione.svg',
-      alt: 'Binario a incasso nel cartongesso con proiettori LED',
-      ripple: false,
+      foto: '/images/corridoio_veletta_faretti.jpg',
+      alt: 'Veletta in cartongesso d\'ingresso con faretti LED a cono radente a Lissone',
+    },
+    {
+      id: 'armadiatura-sottofalda-led',
+      categoria: 'entrambi',
+      categoriaLabel: 'Cartongesso & Luce',
+      titolo: 'Boiserie sagomata a listelli e gola LED inclinata',
+      desc: 'Chiusura vano sottofalda con boiserie scura a listelli acustici e taglio di luce continuo che segue l\'andamento del tetto.',
+      luogo: 'Monza (MB)',
+      foto: '/images/armadiatura_sottofalda_led.jpg',
+      alt: 'Chiusura sottofalda con boiserie scura e profilo LED inclinato a Monza',
     },
   ];
 
   const lavoriFiltrati = filter === 'tutti' 
     ? lavori 
-    : lavori.filter(l => l.categoria === filter || (filter === 'entrambi' && l.categoria === 'entrambi'));
+    : lavori.filter(l => {
+        if (filter === 'entrambi') return l.categoria === 'entrambi';
+        return l.categoria === filter || l.categoria === 'entrambi';
+      });
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 space-y-20 pb-28">
@@ -105,7 +114,7 @@ export default function Lavori() {
           Lavori e cantieri reali.
         </h1>
         <p className="text-sm sm:text-base text-[#141414]/75 mt-3.5 max-w-2xl leading-relaxed font-sans">
-          Fotografie e dettagli costruttivi di lavorazioni eseguite tra Monza, Brianza e Milano. Nessun rendering o immagine di repertorio.
+          Fotografie e dettagli costruttivi di lavorazioni eseguite da Antonio Serratore tra Monza, Brianza e Milano. Nessun rendering o immagine di repertorio.
         </p>
 
         {/* Filtri */}
@@ -129,7 +138,7 @@ export default function Lavori() {
         </div>
       </header>
 
-      {/* Griglia Lavori con Effetto Hover Inset Clip-Path e Onda d'Acqua */}
+      {/* Griglia Lavori con Effetto Hover Inset Clip-Path e Ripple */}
       <section aria-label="Galleria lavori">
         <div className="pgrid">
           {lavoriFiltrati.map((l) => (
@@ -142,15 +151,8 @@ export default function Lavori() {
               year="2026"
               place={l.luogo}
               title={l.titolo}
-            >
-              <RippleImage
-                src={l.foto}
-                alt={l.alt}
-                aspectRatio="4 / 3"
-                amp={0.005}
-                className="w-full h-full"
-              />
-            </ProjectCard>
+              desc={l.desc}
+            />
           ))}
         </div>
       </section>

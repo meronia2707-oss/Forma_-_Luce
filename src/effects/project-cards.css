@@ -97,6 +97,14 @@
   text-transform: none;
   transition: transform var(--dur) var(--ease);
 }
+.pcard__desc {
+  margin: 0.6em 0 0 0;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: clamp(12px, 0.85vw, 14px);
+  line-height: 1.5;
+  color: rgba(20, 20, 20, 0.72);
+  transition: transform var(--dur) var(--ease);
+}
 .pcard__arrow {
   position: absolute;
   right: var(--p);
@@ -135,7 +143,8 @@
   .pcard:hover .pcard__meta > span:last-child {
     transform: translateX(calc(var(--p) * -1));
   }
-  .pcard:hover .pcard__title {
+  .pcard:hover .pcard__title,
+  .pcard:hover .pcard__desc {
     transform: translateX(var(--p));
   }
   .pcard:hover .pcard__arrow {
@@ -158,7 +167,8 @@
 .pcard:focus-visible .pcard__meta > span:last-child {
   transform: translateX(calc(var(--p) * -1));
 }
-.pcard:focus-visible .pcard__title {
+.pcard:focus-visible .pcard__title,
+.pcard:focus-visible .pcard__desc {
   transform: translateX(var(--p));
 }
 .pcard:focus-visible .pcard__arrow {
@@ -170,6 +180,7 @@
   .pcard__meta,
   .pcard__meta > span,
   .pcard__title,
+  .pcard__desc,
   .pcard__arrow {
     transition-duration: 0.01ms !important;
   }

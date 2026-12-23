@@ -72,7 +72,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ─── 2. TRE LAVORI IN EVIDENZA ─── */}
+      {/* ─── 2. SELEZIONE CANTIERI IN EVIDENZA ─── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-4 mb-12 pb-4 border-b border-[#d9d7d2]">
           <div>
@@ -97,6 +97,7 @@ export default function Home() {
             year="2026"
             place="Lesmo (MB)"
             title="Gola luminosa radente su pietra a spacco"
+            desc="Taglio di luce verticale radente per evidenziare le venature materiche della roccia viva all'ingresso."
           />
 
           <ProjectCard
@@ -107,6 +108,29 @@ export default function Home() {
             year="2026"
             place="Monza (MB)"
             title="Riqualificazione sottotetto e tagli luce inclinati"
+            desc="Controsoffitto sagomato sulle falde del tetto con profili LED a filo, bocchette filomuro e boiserie acustica."
+          />
+
+          <ProjectCard
+            to="/lavori"
+            src="/images/gradinata_led_esterni.jpg"
+            alt="Gradinata villa illuminata con segnapasso LED incassati ad Arcore"
+            category="Illuminotecnica &bull; Esterni"
+            year="2026"
+            place="Arcore (MB)"
+            title="Gradinata d'ingresso e segnapasso LED a raso"
+            desc="Posa e allacciamento faretti da incasso calpestabili nei gradini esterni per un effetto sospeso e guida visiva in notturna."
+          />
+
+          <ProjectCard
+            to="/lavori"
+            src="/images/camera_mansarda_testiera.jpg"
+            alt="Testiera letto in cartongesso con veletta LED e lampade a sospensione a Desio"
+            category="Cartongesso &bull; Arredo"
+            year="2026"
+            place="Desio (MB)"
+            title="Testiera divisoria in cartongesso e sospensioni"
+            desc="Struttura autoportante rasata a gesso con veletta luminosa superiore e discesa di lampade tubolari integrate sui comodini."
           />
         </div>
       </section>

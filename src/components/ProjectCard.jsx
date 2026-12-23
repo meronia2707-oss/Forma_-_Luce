@@ -15,6 +15,7 @@ export default function ProjectCard({
   year = '2026',
   place = 'Monza e Brianza',
   title = 'Progetto sartoriale',
+  desc = '',
   priority = false,
   aspectRatio = '4 / 3',
   children,
@@ -51,6 +52,12 @@ export default function ProjectCard({
           </svg>
         </span>
       </div>
+
+      {desc && (
+        <p className="pcard__desc">
+          {desc}
+        </p>
+      )}
     </Link>
   );
 }
