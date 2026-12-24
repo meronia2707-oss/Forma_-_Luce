@@ -5,7 +5,6 @@ import MobileBar from './components/MobileBar';
 import IntroAnimation from './components/IntroAnimation';
 import { useLenis } from './hooks/useLenis';
 import Home from './pages/Home';
-import Lavori from './pages/Lavori';
 import Servizi from './pages/Servizi';
 import Contatti from './pages/Contatti';
 import Preventivo from './pages/Preventivo';
@@ -119,9 +118,8 @@ export default function App() {
     switch (currentPath) {
       case '/':
       case '/index.html':
-        return <Home />;
       case '/lavori':
-        return <Lavori />;
+        return <Home />;
       case '/servizi':
         return <Servizi />;
       case '/contatti':

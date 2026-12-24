@@ -31,7 +31,6 @@ export default function Footer() {
           </span>
           <ul className="space-y-2 text-xs">
             <li><Link to="/" label="Home" className="text-[#141414]/80 hover:text-[#141414]">Home</Link></li>
-            <li><Link to="/lavori" label="Lavori" className="text-[#141414]/80 hover:text-[#141414]">Lavori realizzati</Link></li>
             <li><Link to="/servizi" label="Servizi" className="text-[#141414]/80 hover:text-[#141414]">Servizi e opere</Link></li>
             <li><Link to="/preventivo" label="Preventivo" className="text-[#141414]/80 hover:text-[#141414]">Richiedi preventivo</Link></li>
             <li><Link to="/contatti" label="Contatti" className="text-[#141414]/80 hover:text-[#141414]">Contatti diretti</Link></li>

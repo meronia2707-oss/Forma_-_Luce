@@ -1,14 +1,83 @@
 import React, { lazy, Suspense } from 'react';
 import Link from '../components/Link';
 import ProjectCard from '../components/ProjectCard';
-import BeforeAfterSlider from '../components/BeforeAfterSlider';
 import AccendiStanza from '../components/AccendiStanza';
 import RippleImage from '../effects/RippleImage';
+import { scrollTo } from '../hooks/useLenis';
 
 const DustParticles = lazy(() => import('../effects/DustParticles'));
 
 export default function Home() {
   const waUrl = "https://wa.me/393452201831?text=Buongiorno%2C%20vorrei%20informazioni%20per%20un%20lavoro%20di%20cartongesso%20e%20luce.";
+
+  const lavori = [
+    {
+      id: 'pietra-lesmo',
+      categoria: 'entrambi',
+      categoriaLabel: 'Cartongesso & Luce',
+      titolo: 'Parete in pietra naturale e gola LED verticale',
+      desc: 'Taglio di luce verticale radente per evidenziare le venature materiche della roccia viva all\'ingresso.',
+      luogo: 'Lesmo (MB)',
+      foto: '/images/parete_led_pietra.jpg',
+      alt: 'Parete in pietra con gola luminosa LED a Lesmo',
+      anno: '2026',
+    },
+    {
+      id: 'gradinata-led-esterni',
+      categoria: 'impianti',
+      categoriaLabel: 'Illuminazione architetturale',
+      titolo: 'Gradinata d\'ingresso e segnapasso LED a raso',
+      desc: 'Posa e allacciamento faretti da incasso calpestabili nei gradini esterni per un effetto sospeso e guida visiva in notturna.',
+      luogo: 'Arcore (MB)',
+      foto: '/images/gradinata_led_esterni.jpg',
+      alt: 'Gradinata villa illuminata con segnapasso LED incassati ad Arcore',
+      anno: '2026',
+    },
+    {
+      id: 'camera-mansarda-testiera',
+      categoria: 'cartongesso',
+      categoriaLabel: 'Cartongesso d\'arredo',
+      titolo: 'Testiera letto divisoria in cartongesso e sospensioni',
+      desc: 'Struttura autoportante rasata a gesso con veletta luminosa superiore e discesa di lampade tubolari integrate sui comodini.',
+      luogo: 'Desio (MB)',
+      foto: '/images/camera_mansarda_testiera.jpg',
+      alt: 'Testiera letto in cartongesso con veletta LED e lampade a sospensione a Desio',
+      anno: '2026',
+    },
+    {
+      id: 'sala-pranzo-taglio-led',
+      categoria: 'entrambi',
+      categoriaLabel: 'Cartongesso & Luce',
+      titolo: 'Taglio di luce lineare LED a scomparsa e applique a raso',
+      desc: 'Profilo perimetrale incassato complanare nel controsoffitto e punti luce a parete con applique a bi-emissione calibrata.',
+      luogo: 'Vimercate (MB)',
+      foto: '/images/sala_pranzo_taglio_led.jpg',
+      alt: 'Sala da pranzo con profilo LED lineare incassato e applique a Vimercate',
+      anno: '2026',
+    },
+    {
+      id: 'corridoio-veletta-faretti',
+      categoria: 'cartongesso',
+      categoriaLabel: 'Cartongesso d\'arredo',
+      titolo: 'Veletta ribassata con faretti LED orientabili radenti',
+      desc: 'Ribassamento geometrico d\'ingresso con alloggiamento faretti a cono di luce radente per valorizzare quadri e finiture materiche.',
+      luogo: 'Lissone (MB)',
+      foto: '/images/corridoio_veletta_faretti.jpg',
+      alt: 'Veletta in cartongesso d\'ingresso con faretti LED a cono radente a Lissone',
+      anno: '2026',
+    },
+    {
+      id: 'armadiatura-sottofalda-led',
+      categoria: 'entrambi',
+      categoriaLabel: 'Cartongesso & Luce',
+      titolo: 'Boiserie sagomata a listelli e gola LED inclinata',
+      desc: 'Chiusura vano sottofalda con boiserie scura a listelli acustici e taglio di luce continuo che segue l\'andamento del tetto.',
+      luogo: 'Monza (MB)',
+      foto: '/images/armadiatura_sottofalda_led.jpg',
+      alt: 'Chiusura sottofalda con boiserie scura e profilo LED inclinato a Monza',
+      anno: '2026',
+    },
+  ];
 
   return (
     <div className="space-y-28 sm:space-y-36 pb-28">
@@ -60,9 +129,13 @@ export default function Home() {
               <Link to="/preventivo" label="Preventivo" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5">
                 Richiedi preventivo
               </Link>
-              <Link to="/lavori" label="Lavori" className="btn uppercase tracking-wider text-xs px-8 py-3.5 hover-underline-reveal">
+              <button
+                type="button"
+                onClick={() => scrollTo('#lavori')}
+                className="btn uppercase tracking-wider text-xs px-8 py-3.5 hover-underline-reveal cursor-pointer"
+              >
                 Guarda i lavori
-              </Link>
+              </button>
               <span className="text-[11px] font-mono text-[#141414]/50 pl-1">
                 Sopralluoghi e preventivi trasparenti senza intermediari
               </span>
@@ -72,98 +145,41 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ─── 2. SELEZIONE CANTIERI IN EVIDENZA ─── */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-4 mb-12 pb-4 border-b border-[#d9d7d2]">
-          <div>
-            <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
-              Selezione di cantieri finiti
-            </p>
-            <h2 data-split className="font-serif italic text-3xl sm:text-5xl font-normal text-[#141414]">
-              Lavori recenti.
-            </h2>
-          </div>
-          <Link to="/lavori" label="Lavori" className="text-xs uppercase tracking-wider font-semibold text-[#141414] hover-underline-reveal">
-            Tutti i cantieri &rarr;
-          </Link>
+      {/* ─── 2. ESPERIENZA IMMERSIVA: ACCENDI LA STANZA (SUBITO DOPO HERO) ─── */}
+      <AccendiStanza />
+
+      {/* ─── 3. PORTFOLIO REALIZZAZIONI REALI ─── */}
+      <section id="lavori" className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="mb-12 pb-6 border-b border-[#d9d7d2]">
+          <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
+            Portfolio realizzazioni reali
+          </p>
+          <h2 data-split className="font-serif italic text-3xl sm:text-5xl font-normal text-[#141414]">
+            I nostri lavori.
+          </h2>
+          <p className="text-xs sm:text-sm text-[#141414]/70 mt-2 max-w-lg font-sans">
+            Fotografie e dettagli costruttivi di cantieri realizzati tra Monza, Brianza e Milano. Nessun rendering o immagine di repertorio.
+          </p>
         </div>
 
         <div className="pgrid">
-          <ProjectCard
-            to="/lavori"
-            src="/images/parete_led_pietra.jpg"
-            alt="Parete in pietra con gola luminosa LED a Lesmo"
-            category="Cartongesso &bull; Luce LED"
-            year="2026"
-            place="Lesmo (MB)"
-            title="Gola luminosa radente su pietra a spacco"
-            desc="Taglio di luce verticale radente per evidenziare le venature materiche della roccia viva all'ingresso."
-          />
-
-          <ProjectCard
-            to="/lavori"
-            src="/images/mansarda_cartongesso.jpg"
-            alt="Controsoffitto mansarda con tagli LED inclinati a Monza"
-            category="Cartongesso &bull; Impianti"
-            year="2026"
-            place="Monza (MB)"
-            title="Riqualificazione sottotetto e tagli luce inclinati"
-            desc="Controsoffitto sagomato sulle falde del tetto con profili LED a filo, bocchette filomuro e boiserie acustica."
-          />
-
-          <ProjectCard
-            to="/lavori"
-            src="/images/gradinata_led_esterni.jpg"
-            alt="Gradinata villa illuminata con segnapasso LED incassati ad Arcore"
-            category="Illuminotecnica &bull; Esterni"
-            year="2026"
-            place="Arcore (MB)"
-            title="Gradinata d'ingresso e segnapasso LED a raso"
-            desc="Posa e allacciamento faretti da incasso calpestabili nei gradini esterni per un effetto sospeso e guida visiva in notturna."
-          />
-
-          <ProjectCard
-            to="/lavori"
-            src="/images/camera_mansarda_testiera.jpg"
-            alt="Testiera letto in cartongesso con veletta LED e lampade a sospensione a Desio"
-            category="Cartongesso &bull; Arredo"
-            year="2026"
-            place="Desio (MB)"
-            title="Testiera divisoria in cartongesso e sospensioni"
-            desc="Struttura autoportante rasata a gesso con veletta luminosa superiore e discesa di lampade tubolari integrate sui comodini."
-          />
+          {lavori.map((item) => (
+            <ProjectCard
+              key={item.id}
+              to="/preventivo"
+              src={item.foto}
+              alt={item.alt}
+              category={item.categoriaLabel}
+              year={item.anno}
+              place={item.luogo}
+              title={item.titolo}
+              desc={item.desc}
+            />
+          ))}
         </div>
       </section>
 
-      {/* ─── 3. ESPERIENZA IMMERSIVA: ACCENDI LA STANZA (SCROLL-DRIVEN) ─── */}
-      <AccendiStanza />
-
-      {/* ─── 4. SLIDER PRIMA / DOPO ─── */}
-      <section className="max-w-4xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-10">
-          <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-1">
-            Confronto fotografico
-          </p>
-          <h2 data-split className="font-serif text-3xl sm:text-5xl font-medium text-[#141414]">
-            Dalla struttura alla luce finita.
-          </h2>
-          <p className="text-xs sm:text-sm text-[#141414]/70 mt-2.5 max-w-md mx-auto">
-            Trascina il cursore orizzontale per osservare il passaggio dal grezzo dell'orditura alla rasatura complanare con luce accesa.
-          </p>
-        </div>
-
-        <div className="border border-[#141414]/25 p-2.5 bg-[#f4f3f0] interactive-card">
-          <BeforeAfterSlider
-            beforeSrc="/images/prima_cantiere.svg"
-            beforeAlt="Parete allo stato grezzo prima dell'intervento"
-            afterSrc="/images/parete_led_pietra.jpg"
-            afterAlt="Parete con pietra naturale e gola LED radente ultimata"
-            beforeTag="Grezzo"
-            afterTag="Finito"
-            aspectRatio="4 / 3"
-          />
-        </div>
-      </section>
+      {/* ─── 4. I DUE MESTIERI ─── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="border-t border-b border-[#d9d7d2] py-16">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
