@@ -18,7 +18,7 @@ export default function Footer() {
             Unico interlocutore per la struttura e l'illuminazione.
           </p>
           <div className="text-xs text-[#141414]/70 pt-2 space-y-1">
-            <p>Ditta individuale di [NOME]</p>
+            <p>Ditta individuale di Antonio Serratore</p>
             <p>P.IVA: [P.IVA]</p>
             <p>Sede operativa: Lesmo (MB) / Zona: Monza, Brianza e Milano</p>
           </div>
@@ -35,6 +35,8 @@ export default function Footer() {
             <li><Link to="/preventivo" label="Preventivo" className="text-[#141414]/80 hover:text-[#141414]">Richiedi preventivo</Link></li>
             <li><Link to="/contatti" label="Contatti" className="text-[#141414]/80 hover:text-[#141414]">Contatti diretti</Link></li>
             <li><Link to="/privacy" label="Privacy" className="text-[#141414]/80 hover:text-[#141414]">Informativa privacy</Link></li>
+            <li><Link to="/cookie" label="Cookie Policy" className="text-[#141414]/80 hover:text-[#141414]">Cookie policy</Link></li>
+            <li><Link to="/termini" label="Termini e Condizioni" className="text-[#141414]/80 hover:text-[#141414]">Termini e condizioni</Link></li>
           </ul>
         </div>
 
@@ -77,7 +79,15 @@ export default function Footer() {
 
       <div className="max-w-6xl mx-auto mt-12 pt-6 border-t border-[#d9d7d2]/60 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#141414]/60 gap-3">
         <p>© {new Date().getFullYear()} Forma &amp; Luce. Tutti i diritti riservati.</p>
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-3 sm:gap-4 flex-wrap justify-center sm:justify-end">
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new CustomEvent('app:open-cookie-banner'))}
+            className="hover:text-[#141414] transition-colors underline decoration-[#d9d7d2] hover:decoration-[#141414] cursor-pointer"
+          >
+            Gestione cookie
+          </button>
+          <span>&bull;</span>
           <button
             type="button"
             onClick={() => window.dispatchEvent(new CustomEvent('app:replay-intro'))}

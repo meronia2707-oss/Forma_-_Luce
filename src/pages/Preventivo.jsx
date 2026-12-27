@@ -333,6 +333,21 @@ export default function Preventivo() {
                   required
                 />
               </label>
+
+              {/* Casella di consenso privacy obbligatoria ai sensi del GDPR */}
+              <div className="pt-2 p-3.5 bg-[#fdfdfb] border border-[#d9d7d2] rounded-[2px]">
+                <label className="flex items-start gap-3 cursor-pointer text-xs text-[#141414]/85 leading-relaxed font-sans">
+                  <input
+                    type="checkbox"
+                    name="privacy_consent"
+                    required
+                    className="mt-0.5 h-4 w-4 rounded border-[#d9d7d2] text-[#141414] focus:ring-[#141414] cursor-pointer"
+                  />
+                  <span>
+                    Dichiaro di aver letto l'<Link to="/privacy" label="Privacy" className="underline font-semibold text-[#141414] hover:text-[#141414]/80">Informativa sulla Privacy</Link> e acconsento al trattamento dei miei dati personali per la formulazione del preventivo e il ricontatto per il sopralluogo ai sensi del Regolamento UE 2016/679 (GDPR). *
+                  </span>
+                </label>
+              </div>
             </div>
 
             {/* Messaggio di Errore chiaro (senza perdere i dati inseriti) */}

@@ -9,7 +9,10 @@ import Servizi from './pages/Servizi';
 import Contatti from './pages/Contatti';
 import Preventivo from './pages/Preventivo';
 import Privacy from './pages/Privacy';
+import Termini from './pages/Termini';
+import CookiePolicy from './pages/CookiePolicy';
 import NotFound from './pages/NotFound';
+import CookieBanner from './components/CookieBanner';
 import { 
   coverPanel, 
   revealPanel, 
@@ -36,6 +39,8 @@ export default function App() {
       '/contatti': 'Contatti & Preventivi | Forma & Luce - Monza, Brianza e Milano',
       '/preventivo': 'Richiesta Preventivo | Forma & Luce - Cartongesso e Impianti Elettrici',
       '/privacy': 'Informativa sulla Privacy | Forma & Luce',
+      '/cookie': 'Cookie Policy | Gestione Consenso & Trasparenza - Forma & Luce',
+      '/termini': 'Termini e Condizioni di Utilizzo | Forma & Luce',
     };
 
     const metaDescriptions = {
@@ -45,6 +50,8 @@ export default function App() {
       '/contatti': 'Richiedi un sopralluogo tecnico o preventivo gratuito a Monza, Lesmo, Vimercate e Milano. Contatto diretto telefonico e WhatsApp.',
       '/preventivo': 'Compila la richiesta di preventivo guidata per opere in cartongesso, velette LED e impianti elettrici certificati tra Monza, Brianza e Milano.',
       '/privacy': 'Informativa sul trattamento dei dati personali del sito web Forma & Luce ai sensi del Regolamento UE 2016/679 (GDPR).',
+      '/cookie': 'Informativa estesa sui cookie e strumenti di archiviazione tecnica ai sensi delle Linee Guida del Garante Privacy del 10 giugno 2021.',
+      '/termini': 'Termini e condizioni generali di navigazione, consultazione preventivi e tutela del copyright per il sito Forma & Luce.',
     };
 
     const title = metaTitles[currentPath] || 'Forma & Luce | Cartongesso d\'Arredo';
@@ -128,6 +135,10 @@ export default function App() {
         return <Preventivo />;
       case '/privacy':
         return <Privacy />;
+      case '/cookie':
+        return <CookiePolicy />;
+      case '/termini':
+        return <Termini />;
       default:
         return <NotFound />;
     }
@@ -144,6 +155,7 @@ export default function App() {
 
       <Footer />
       <MobileBar />
+      <CookieBanner />
     </div>
   );
 }

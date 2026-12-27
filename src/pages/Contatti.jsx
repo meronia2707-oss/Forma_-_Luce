@@ -215,6 +215,20 @@ export default function Contatti() {
                 ></textarea>
               </div>
 
+              {/* Casella di consenso privacy obbligatoria */}
+              <div className="p-3.5 bg-[#fdfdfb] border border-[#d9d7d2] rounded-[2px]">
+                <label className="flex items-start gap-3 cursor-pointer text-xs text-[#141414]/85 leading-relaxed font-sans">
+                  <input
+                    type="checkbox"
+                    required
+                    className="mt-0.5 h-4 w-4 rounded border-[#d9d7d2] text-[#141414] focus:ring-[#141414] cursor-pointer"
+                  />
+                  <span>
+                    Ho letto l'<a href="/privacy" onClick={(e) => { e.preventDefault(); window.dispatchEvent(new CustomEvent('app:navigate', { detail: { to: '/privacy', label: 'Privacy' } })); }} className="underline font-semibold text-[#141414] hover:text-[#141414]/80">Informativa sulla Privacy</a> e acconsento al trattamento dei dati inviati per ricontatto e sopralluogo (GDPR). *
+                  </span>
+                </label>
+              </div>
+
               <div className="pt-2">
                 <button
                   type="submit"

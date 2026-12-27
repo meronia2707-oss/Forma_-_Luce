@@ -25,10 +25,10 @@ export default function Privacy() {
             1. Titolare del trattamento
           </h2>
           <p>
-            Il titolare del trattamento dei dati è la ditta individuale <strong>Forma &amp; Luce di [NOME]</strong>, con sede operativa in [INDIRIZZO/SEDE], P.IVA [P.IVA].
+            Il titolare del trattamento dei dati è la ditta individuale <strong>Forma &amp; Luce di Antonio Serratore</strong>, con sede operativa a Lesmo (MB), P.IVA [P.IVA].
           </p>
           <p>
-            Per qualsiasi chiarimento in merito al trattamento dei dati personali o per l'esercizio dei diritti previsti dal Regolamento, è possibile scrivere all'indirizzo email: <a href="mailto:[EMAIL]" className="underline font-medium text-[#141414]">[EMAIL]</a>.
+            Per qualsiasi chiarimento in merito al trattamento dei dati personali o per l'esercizio dei diritti previsti dal Regolamento, è possibile scrivere all'indirizzo email: <a href="mailto:[EMAIL]" className="underline font-medium text-[#141414]">[EMAIL]</a> oppure contattare il numero <a href="tel:3452201831" className="underline font-medium text-[#141414]">345 220 1831</a>.
           </p>
         </section>
 
@@ -73,13 +73,16 @@ export default function Privacy() {
             4. Cookie e strumenti di tracciamento
           </h2>
           <p>
-            Questo sito web è progettato secondo principi di riservatezza e leggerezza:
+            Questo sito web è progettato secondo principi di riservatezza, trasparenza e minimizzazione dei dati:
           </p>
           <ul className="list-disc pl-5 space-y-1.5 text-xs text-[#141414]/80">
-            <li><strong>Zero cookie di profilazione o tracciamento pubblicitario</strong>: non utilizziamo pixel di terze parti (come Meta Pixel, Google Ads o simili).</li>
+            <li><strong>Zero cookie di profilazione o tracciamento pubblicitario</strong>: non utilizziamo pixel di terze parti (come Meta Pixel, Google Ads o simili) né cediamo dati ad intermediari.</li>
             <li><strong>Nessun cookie analitico invasivo</strong>: i font sono ospitati localmente sul server senza chiamate a server esterni di profilazione.</li>
-            <li><strong>Archiviazione tecnica di sessione</strong>: viene utilizzato unicamente lo storage di sessione del browser (`sessionStorage`) per evitare di mostrare ripetutamente l'animazione di precarico all'utente durante la stessa sessione di navigazione.</li>
+            <li><strong>Archiviazione tecnica e consenso</strong>: viene utilizzato unicamente lo storage di sessione del browser (<code>sessionStorage</code>) per gestire le transizioni fluide e il <code>localStorage</code> per salvare la scelta espressa nel banner cookie.</li>
           </ul>
+          <p className="text-xs pt-1">
+            Per l'elenco completo, la tabella riassuntiva e la gestione in tempo reale delle tue scelte, consulta la nostra <Link to="/cookie" label="Cookie Policy" className="underline font-medium text-[#141414]">Cookie Policy dedicata</Link>.
+          </p>
         </section>
 
         <section className="space-y-3">
@@ -109,9 +112,15 @@ export default function Privacy() {
 
       </div>
 
-      <div className="pt-4">
+      <div className="pt-4 flex items-center gap-4">
         <Link to="/" label="Home" className="btn text-xs">
           &larr; Torna alla Home
+        </Link>
+        <Link to="/cookie" label="Cookie Policy" className="text-xs underline text-[#141414]/70 hover:text-[#141414]">
+          Cookie Policy
+        </Link>
+        <Link to="/termini" label="Termini e Condizioni" className="text-xs underline text-[#141414]/70 hover:text-[#141414]">
+          Termini e Condizioni
         </Link>
       </div>
 
