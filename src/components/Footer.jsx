@@ -3,7 +3,7 @@ import Link from './Link';
 
 export default function Footer() {
   return (
-    <footer className="border-t border-[#d9d7d2] bg-[#f4f3f0] py-16 px-4 sm:px-6">
+    <footer className="border-t border-[#d9d7d2] bg-[#f4f3f0] pt-14 sm:pt-16 pb-28 md:pb-16 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10">
         
         {/* Col 1: Brand & Dati attività */}

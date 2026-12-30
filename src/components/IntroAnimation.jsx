@@ -4,12 +4,24 @@ export default function IntroAnimation({ onComplete }) {
   const containerRef = useRef(null);
   const canvasRef = useRef(null);
   const [isVia, setIsVia] = useState(false);
-  const [isMounted, setIsMounted] = useState(true);
+  const [isMounted, setIsMounted] = useState(() => {
+    if (typeof window === 'undefined') return true;
+    try {
+      return !sessionStorage.getItem('forma_luce_intro_seen');
+    } catch {
+      return true;
+    }
+  });
   const animRef = useRef({ id: null, t0: null, ended: false });
 
   const fine = useCallback(() => {
     if (animRef.current.ended) return;
     animRef.current.ended = true;
+    try {
+      sessionStorage.setItem('forma_luce_intro_seen', '1');
+    } catch {
+      // Ignora errori di storage
+    }
     if (animRef.current.id) {
       cancelAnimationFrame(animRef.current.id);
     }
@@ -264,7 +276,7 @@ export default function IntroAnimation({ onComplete }) {
         type="button"
         id="salta"
         onClick={fine}
-        className="absolute right-5 sm:right-8 bottom-[calc(20px+env(safe-area-inset-bottom,0px))] bg-[#f4f3f0] text-[#141414] border border-[#8d8f8a] px-4 py-2 text-xs font-sans tracking-[0.14em] uppercase font-medium hover:bg-[#141414] hover:text-[#f4f3f0] hover:border-[#141414] transition-colors cursor-pointer z-10 rounded-[2px]"
+        className="absolute right-5 sm:right-8 bottom-[calc(76px+env(safe-area-inset-bottom,0px))] md:bottom-8 bg-[#f4f3f0] text-[#141414] border border-[#8d8f8a] px-4 py-2.5 text-xs font-sans tracking-[0.14em] uppercase font-medium hover:bg-[#141414] hover:text-[#f4f3f0] hover:border-[#141414] transition-colors cursor-pointer z-20 rounded-[2px] shadow-md active:scale-95"
       >
         Salta
       </button>

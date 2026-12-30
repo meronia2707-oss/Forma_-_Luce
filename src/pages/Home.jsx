@@ -80,7 +80,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="space-y-28 sm:space-y-36 pb-28">
+    <div className="space-y-16 sm:space-y-24 md:space-y-32 pb-24 sm:pb-28">
       
       {/* ─── 1. HERO CON POLVERE SOTTILE E TIPOGRAFIA EDITORIALE (STILE SAMPLE) ─── */}
       <section 
@@ -102,18 +102,18 @@ export default function Home() {
 
             {/* Titoli grandi editoriali a tutta larghezza in corsivo Cormorant Garamond */}
             <div className="space-y-2 sm:space-y-4">
-              <span className="block font-serif italic text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-normal text-[#141414]/50 leading-[1.08]">
+              <span className="block font-serif italic text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-normal text-[#141414]/50 leading-[1.1]">
                 Hai uno spazio in mente?
               </span>
-              <h1 data-split className="font-serif italic text-5xl sm:text-7xl md:text-8xl lg:text-[104px] font-normal text-[#141414] leading-[0.98] tracking-[-0.02em]">
+              <h1 data-split className="font-serif italic text-4xl sm:text-6xl md:text-8xl lg:text-[104px] font-normal text-[#141414] leading-[1.02] sm:leading-[0.98] tracking-[-0.02em]">
                 Diamo forma alla tua casa.
               </h1>
             </div>
 
             {/* SOTTO: Slogan secondario a tutta larghezza in sans pulito ed editoriale */}
-            <div className="pt-2 grid grid-cols-1 md:grid-cols-12 gap-6 items-baseline border-t border-[#d9d7d2]/60">
+            <div className="pt-2 grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 items-baseline border-t border-[#d9d7d2]/60">
               <div className="md:col-span-5">
-                <p className="text-lg sm:text-2xl font-medium text-[#141414] leading-snug">
+                <p className="text-base sm:text-xl md:text-2xl font-medium text-[#141414] leading-snug">
                   Cartongesso, impianti elettrici e ristrutturazioni rapide.
                 </p>
               </div>
@@ -125,18 +125,18 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="pt-2 flex flex-wrap items-center gap-5">
-              <Link to="/preventivo" label="Preventivo" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5">
+            <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-5">
+              <Link to="/preventivo" label="Preventivo" className="btn btn--solid uppercase tracking-wider text-xs px-8 py-3.5 text-center justify-center">
                 Richiedi preventivo
               </Link>
               <button
                 type="button"
                 onClick={() => scrollTo('#lavori')}
-                className="btn uppercase tracking-wider text-xs px-8 py-3.5 hover-underline-reveal cursor-pointer"
+                className="btn uppercase tracking-wider text-xs px-8 py-3.5 hover-underline-reveal cursor-pointer text-center justify-center"
               >
                 Guarda i lavori
               </button>
-              <span className="text-[11px] font-mono text-[#141414]/50 pl-1">
+              <span className="text-[11px] font-mono text-[#141414]/50 pl-1 text-center sm:text-left">
                 Sopralluoghi e preventivi trasparenti senza intermediari
               </span>
             </div>
@@ -278,26 +278,26 @@ export default function Home() {
 
       {/* ─── 6. CTA FINALE ─── */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-        <div className="border border-[#141414] p-10 sm:p-16 bg-[#f4f3f0] interactive-card">
+        <div className="border border-[#141414] p-6 sm:p-14 bg-[#f4f3f0] interactive-card">
           <p className="text-xs text-[#141414]/60 font-normal tracking-wide mb-2">
             Inizia da qui
           </p>
-          <h2 data-split className="font-serif italic text-3xl sm:text-5xl font-normal text-[#141414]">
+          <h2 data-split className="font-serif italic text-2xl sm:text-4xl md:text-5xl font-normal text-[#141414]">
             Diamo vita al tuo progetto.
           </h2>
           <p className="text-xs sm:text-sm text-[#141414]/75 mt-3 max-w-lg mx-auto leading-relaxed">
             Invia una foto della stanza o una piantina. Rispondo direttamente per fissare un sopralluogo tecnico senza impegno.
           </p>
 
-          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link to="/preventivo" label="Preventivo" className="btn btn--solid w-full sm:w-auto uppercase tracking-wider text-xs px-8 py-3.5">
+          <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4">
+            <Link to="/preventivo" label="Preventivo" className="btn btn--solid w-full sm:w-auto uppercase tracking-wider text-xs px-8 py-3.5 text-center justify-center">
               Richiedi preventivo
             </Link>
             <a
               href={waUrl}
               target="_blank"
               rel="noreferrer"
-              className="btn w-full sm:w-auto uppercase tracking-wider text-xs px-8 py-3.5 hover-underline-reveal"
+              className="btn w-full sm:w-auto uppercase tracking-wider text-xs px-8 py-3.5 hover-underline-reveal text-center justify-center"
             >
               Scrivi su WhatsApp
             </a>

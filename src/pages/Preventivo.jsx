@@ -6,7 +6,7 @@ const ACCESS_KEY = "INSERISCI_LA_TUA_ACCESS_KEY"; // da web3forms.com
 const isKeyConfigured = ACCESS_KEY && !ACCESS_KEY.startsWith("INSERISCI");
 
 const campo =
-  "mt-1.5 w-full border border-[#d9d7d2] bg-[#fdfdfb] p-3.5 text-[#141414] text-sm font-sans outline-none focus:border-[#141414] rounded-[2px] transition-colors";
+  "mt-1.5 w-full border border-[#d9d7d2] bg-[#fdfdfb] p-3 sm:p-3.5 text-[#141414] text-base sm:text-sm font-sans outline-none focus:border-[#141414] rounded-[2px] transition-colors";
 
 export default function Preventivo() {
   const [passo, setPasso] = useState(0);
@@ -131,12 +131,12 @@ export default function Preventivo() {
 
       {/* Modulo Multistep */}
       {stato !== "ok" && stato !== "configurazione_mancante" && (
-        <div className="border border-[#d9d7d2] p-6 sm:p-10 bg-[#f4f3f0] interactive-card">
-          {/* Indicatore dei 3 passaggi */}
-          <div className="flex items-center justify-between pb-6 mb-8 border-b border-[#d9d7d2]/70 text-xs font-mono uppercase tracking-wider text-[#141414]/60">
+        <div className="border border-[#d9d7d2] p-4 sm:p-10 bg-[#f4f3f0] interactive-card">
+          {/* Indicatore dei 3 passaggi (ottimizzato responsive per evitare a capo su mobile) */}
+          <div className="flex items-center justify-between pb-5 mb-8 border-b border-[#d9d7d2]/70 text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#141414]/60 gap-1">
             <span className={passo === 0 ? "font-bold text-[#141414]" : ""}>1. Recapiti</span>
             <span className="text-[#d9d7d2]">&rarr;</span>
-            <span className={passo === 1 ? "font-bold text-[#141414]" : ""}>2. Immobile &amp; Lavoro</span>
+            <span className={passo === 1 ? "font-bold text-[#141414]" : ""}>2. Immobile</span>
             <span className="text-[#d9d7d2]">&rarr;</span>
             <span className={passo === 2 ? "font-bold text-[#141414]" : ""}>3. Dettagli</span>
           </div>

@@ -6,6 +6,7 @@ export default function Header({ currentPath }) {
 
   const navItems = [
     { to: '/', label: 'Home' },
+    { to: '/lavori', label: 'Lavori' },
     { to: '/servizi', label: 'Servizi' },
     { to: '/contatti', label: 'Contatti' },
   ];
@@ -63,47 +64,63 @@ export default function Header({ currentPath }) {
           </Link>
         </div>
 
-        {/* Mobile Hamburger Toggle */}
+        {/* Mobile Hamburger Toggle con trasformazione fluida in 'X' */}
         <button
           type="button"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="md:hidden p-2 text-[#141414] focus:outline-none"
+          className="md:hidden p-2.5 text-[#141414] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#141414] rounded-[2px]"
           aria-expanded={mobileMenuOpen}
           aria-label={mobileMenuOpen ? 'Chiudi menu' : 'Apri menu'}
         >
-          <span className="block w-5 h-0.5 bg-[#141414] mb-1.5 transition-transform" />
-          <span className="block w-5 h-0.5 bg-[#141414]" />
+          <div className="w-5 h-3.5 relative flex flex-col justify-between">
+            <span
+              className={`block w-5 h-0.5 bg-[#141414] transition-all duration-300 origin-center ${
+                mobileMenuOpen ? 'rotate-45 translate-y-[6px]' : ''
+              }`}
+            />
+            <span
+              className={`block w-5 h-0.5 bg-[#141414] transition-all duration-300 origin-center ${
+                mobileMenuOpen ? '-rotate-45 -translate-y-[6px]' : ''
+              }`}
+            />
+          </div>
         </button>
 
       </div>
 
       {/* Mobile Dropdown */}
       {mobileMenuOpen && (
-        <div className="md:hidden border-t border-[#d9d7d2] bg-[#f4f3f0] px-4 py-6 space-y-4">
-          <nav className="flex flex-col space-y-3" aria-label="Menu mobile">
+        <div className="md:hidden border-t border-[#d9d7d2] bg-[#f4f3f0] px-4 py-6 space-y-4 shadow-lg animate-in fade-in slide-in-from-top-2 duration-200">
+          <nav className="flex flex-col space-y-1" aria-label="Menu mobile">
             {navItems.map((item) => (
               <Link
                 key={item.to}
                 to={item.to}
                 label={item.label}
                 onClick={handleNavClick}
-                className={`text-sm tracking-wider uppercase py-2 border-b border-[#d9d7d2]/40 ${
-                  currentPath === item.to ? 'font-semibold text-[#141414]' : 'text-[#141414]/70'
+                className={`text-xs tracking-[0.14em] uppercase py-3 min-h-[44px] flex items-center border-b border-[#d9d7d2]/40 transition-colors ${
+                  currentPath === item.to ? 'font-semibold text-[#141414]' : 'text-[#141414]/70 hover:text-[#141414]'
                 }`}
               >
                 {item.label}
               </Link>
             ))}
           </nav>
-          <div className="pt-2 flex flex-col gap-3">
+          <div className="pt-2 flex flex-col gap-2.5">
             <Link
               to="/preventivo"
               label="Preventivo"
               onClick={handleNavClick}
-              className="btn btn--solid w-full text-center py-3 text-xs uppercase tracking-wider"
+              className="btn btn--solid w-full text-center py-3 text-xs uppercase tracking-wider min-h-[44px] flex items-center justify-center"
             >
               Richiedi preventivo
             </Link>
+            <a
+              href="tel:3452201831"
+              className="btn w-full text-center py-2.5 text-xs uppercase tracking-wider border border-[#141414]/30 text-[#141414]/80 min-h-[44px] flex items-center justify-center"
+            >
+              Chiama: 345 220 1831
+            </a>
           </div>
         </div>
       )}

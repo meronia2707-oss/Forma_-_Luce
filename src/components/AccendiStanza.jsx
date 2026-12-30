@@ -131,11 +131,11 @@ export default function AccendiStanza() {
   return (
     <section 
       ref={sezione} 
-      className="relative h-[175vh] sm:h-[210vh]"
+      className="relative h-[140vh] sm:h-[200vh]"
       aria-label="Esperienza immersiva di accensione della luce"
     >
-      {/* Container Sticky ancorato nello spazio visibile sotto l'header (top-20) */}
-      <div className="sticky top-20 sm:top-22 h-[calc(100vh-5rem)] sm:h-[calc(100vh-5.5rem)] w-full flex flex-col items-center justify-center px-4 sm:px-6">
+      {/* Container Sticky ancorato nello spazio visibile sopra la MobileBar (con pb-16 su mobile) */}
+      <div className="sticky top-20 sm:top-22 h-[calc(100dvh-5rem)] sm:h-[calc(100vh-5.5rem)] pb-16 md:pb-0 w-full flex flex-col items-center justify-center px-3 sm:px-6">
         
         {/* Intestazione Sezione: compatta, elegante, senza data-split per evitare tagli orizzontali */}
         <div className="text-center mb-3 sm:mb-4 max-w-xl px-2">
@@ -156,7 +156,7 @@ export default function AccendiStanza() {
           className="relative w-full max-w-2xl sm:max-w-3xl border border-[#141414]/20 p-2 sm:p-2.5 bg-[#fdfdfb] interactive-card transition-shadow duration-300"
         >
           
-          <div className="relative aspect-[16/10] max-h-[42vh] sm:max-h-[45vh] w-full overflow-hidden bg-[#100e0c] rounded-[1px]">
+          <div className="relative aspect-[16/10] max-h-[30vh] sm:max-h-[45vh] w-full overflow-hidden bg-[#100e0c] rounded-[1px]">
             {/* Livello 1: Stanza buia / penombra */}
             <img
               className={imgClass}
@@ -214,40 +214,40 @@ export default function AccendiStanza() {
           <div className="mt-2.5 px-1 space-y-2">
             
             {/* Riga di stato e preset cliccabili */}
-            <div className="flex items-center justify-between gap-2 text-xs text-[#141414]">
+            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-1.5 sm:gap-2 text-xs text-[#141414]">
               
               {/* Dicitura fase corrente */}
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-2 min-w-0 w-full sm:w-auto">
                 <span
-                  className="w-2 h-2 rounded-full inline-block transition-colors duration-300 shadow-sm"
+                  className="w-2 h-2 rounded-full inline-block transition-colors duration-300 shadow-sm shrink-0"
                   style={{ backgroundColor: fase.coloreDot }}
                   aria-hidden="true"
                 />
-                <span className="font-mono text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold text-[#141414] truncate max-w-[200px] sm:max-w-none">
+                <span className="font-mono text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold text-[#141414] truncate">
                   {fase.num} &bull; {fase.label}
                 </span>
               </div>
 
               {/* Pulsanti di preset rapido (Spento / LED / Tutto acceso) */}
-              <div className="flex items-center gap-1.5 text-[10px] sm:text-[11px] font-mono shrink-0">
+              <div className="flex items-center gap-1.5 text-[10px] sm:text-[11px] font-mono shrink-0 self-end sm:self-auto">
                 <button
                   type="button"
                   onClick={() => saltaA(0.05)}
-                  className="px-2 py-0.5 border border-[#d9d7d2] bg-white/70 hover:bg-[#141414] hover:text-white transition-colors cursor-pointer rounded-[2px]"
+                  className="px-2 py-1 sm:py-0.5 border border-[#d9d7d2] bg-white/80 hover:bg-[#141414] hover:text-white transition-colors cursor-pointer rounded-[2px]"
                 >
                   Spento
                 </button>
                 <button
                   type="button"
                   onClick={() => saltaA(0.40)}
-                  className="px-2 py-0.5 border border-[#d9d7d2] bg-white/70 hover:bg-[#141414] hover:text-white transition-colors cursor-pointer rounded-[2px]"
+                  className="px-2 py-1 sm:py-0.5 border border-[#d9d7d2] bg-white/80 hover:bg-[#141414] hover:text-white transition-colors cursor-pointer rounded-[2px]"
                 >
                   Gola LED
                 </button>
                 <button
                   type="button"
                   onClick={() => saltaA(0.85)}
-                  className="px-2 py-0.5 border border-[#d9d7d2] bg-white/70 hover:bg-[#141414] hover:text-white transition-colors cursor-pointer rounded-[2px]"
+                  className="px-2 py-1 sm:py-0.5 border border-[#d9d7d2] bg-white/80 hover:bg-[#141414] hover:text-white transition-colors cursor-pointer rounded-[2px]"
                 >
                   Piena luce
                 </button>

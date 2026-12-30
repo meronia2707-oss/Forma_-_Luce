@@ -125,7 +125,7 @@ export default function Contatti() {
 
         {/* Modulo di contatto */}
         <div className="lg:col-span-7">
-          <div className="border border-[#141414] p-8 sm:p-12 bg-[#f4f3f0] interactive-card">
+          <div className="border border-[#141414] p-5 sm:p-12 bg-[#f4f3f0] interactive-card">
             <h2 className="font-serif italic text-2xl sm:text-3xl font-normal text-[#141414] mb-2">
               Richiedi stima o sopralluogo.
             </h2>
@@ -135,7 +135,7 @@ export default function Contatti() {
 
             <form onSubmit={handleSubmit} className="space-y-5 font-sans">
               
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                 <div>
                   <label htmlFor="nome" className="block text-xs font-semibold text-[#141414] mb-1.5">
                     Nome e cognome *
@@ -147,7 +147,7 @@ export default function Contatti() {
                     placeholder="Mario Rossi"
                     value={formData.nome}
                     onChange={(e) => setFormData({ ...formData, nome: e.target.value })}
-                    className="w-full px-4 py-3 text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
+                    className="w-full px-4 py-3 text-base sm:text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
                   />
                 </div>
 
@@ -162,12 +162,12 @@ export default function Contatti() {
                     placeholder="333 1234567"
                     value={formData.telefono}
                     onChange={(e) => setFormData({ ...formData, telefono: e.target.value })}
-                    className="w-full px-4 py-3 text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
+                    className="w-full px-4 py-3 text-base sm:text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
                   />
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
                 <div>
                   <label htmlFor="comune" className="block text-xs font-semibold text-[#141414] mb-1.5">
                     Comune o zona dell'immobile *
@@ -179,7 +179,7 @@ export default function Contatti() {
                     placeholder="es. Monza, Lesmo, Milano..."
                     value={formData.comune}
                     onChange={(e) => setFormData({ ...formData, comune: e.target.value })}
-                    className="w-full px-4 py-3 text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
+                    className="w-full px-4 py-3 text-base sm:text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
                   />
                 </div>
 
@@ -191,7 +191,7 @@ export default function Contatti() {
                     id="servizio"
                     value={formData.servizio}
                     onChange={(e) => setFormData({ ...formData, servizio: e.target.value })}
-                    className="w-full px-4 py-3 text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
+                    className="w-full px-4 py-3 text-base sm:text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
                   >
                     <option value="cartongesso-luce">Cartongesso d'arredo e Gole LED</option>
                     <option value="cartongesso">Solo opere in cartongesso</option>
@@ -211,7 +211,7 @@ export default function Contatti() {
                   placeholder="es. Vorrei realizzare una veletta con taglio LED nel soggiorno di circa 30 mq..."
                   value={formData.messaggio}
                   onChange={(e) => setFormData({ ...formData, messaggio: e.target.value })}
-                  className="w-full px-4 py-3 text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
+                  className="w-full px-4 py-3 text-base sm:text-xs bg-white border border-[#d9d7d2] rounded-[2px] focus:border-[#141414] outline-none text-[#141414]"
                 ></textarea>
               </div>
 

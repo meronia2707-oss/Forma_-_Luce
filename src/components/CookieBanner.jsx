@@ -79,7 +79,7 @@ export default function CookieBanner() {
     <div
       role="region"
       aria-label="Informativa e gestione consenso cookie"
-      className="fixed bottom-0 inset-x-0 z-50 p-3 sm:p-5 bg-gradient-to-t from-black/20 to-transparent pointer-events-none transition-all duration-300"
+      className="fixed bottom-[64px] md:bottom-0 inset-x-0 z-50 p-2.5 sm:p-5 bg-gradient-to-t from-black/20 to-transparent pointer-events-none transition-all duration-300"
     >
       <div className="max-w-4xl mx-auto bg-[#f4f3f0] border border-[#141414] shadow-2xl p-5 sm:p-7 pointer-events-auto rounded-[2px] text-[#141414] space-y-4">
         

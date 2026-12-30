@@ -24,6 +24,15 @@ export function useLenis() {
     if (typeof window === 'undefined') return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
+    // Su dispositivi touch e smartphone (iOS Safari / Android) lasciamo lo scorrimento nativo
+    // per evitare l'effetto gommoso o ritardi al tocco del dito.
+    // Lenis opera solo su desktop/mousewheel dove l'inerzia fluida fa la differenza.
+    const isTouch = window.matchMedia('(pointer: coarse)').matches || window.innerWidth < 768;
+    if (isTouch) {
+      document.documentElement.classList.add('lenis-ready');
+      return;
+    }
+
     const lenis = new Lenis({
       duration: 1.25,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -31,7 +40,6 @@ export function useLenis() {
       gestureOrientation: 'vertical',
       smoothWheel: true,
       wheelMultiplier: 0.95,
-      touchMultiplier: 1.3,
       autoResize: true,
     });
 
