@@ -8,7 +8,7 @@ import '../effects/project-cards.css';
  * Utilizza il componente Link con transizione a pannello per non ricaricare la pagina.
  */
 export default function ProjectCard({
-  to = '/lavori',
+  to = '/preventivo',
   src,
   alt = '',
   category = 'Cartongesso',

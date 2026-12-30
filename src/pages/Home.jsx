@@ -12,6 +12,17 @@ export default function Home() {
 
   const lavori = [
     {
+      id: 'mansarda-monza',
+      categoria: 'entrambi',
+      categoriaLabel: 'Cartongesso & Impianti',
+      titolo: 'Riqualificazione sottotetto e tagli LED inclinati',
+      desc: 'Controsoffitto sagomato sulle falde del tetto con profili LED a filo, bocchette filomuro e boiserie acustica.',
+      luogo: 'Monza (MB)',
+      foto: '/images/mansarda_cartongesso.jpg',
+      alt: 'Controsoffitto mansarda con tagli LED inclinati a Monza',
+      anno: '2026',
+    },
+    {
       id: 'pietra-lesmo',
       categoria: 'entrambi',
       categoriaLabel: 'Cartongesso & Luce',
@@ -31,6 +42,17 @@ export default function Home() {
       luogo: 'Arcore (MB)',
       foto: '/images/gradinata_led_esterni.jpg',
       alt: 'Gradinata villa illuminata con segnapasso LED incassati ad Arcore',
+      anno: '2026',
+    },
+    {
+      id: 'villa-esterni-notturna',
+      categoria: 'impianti',
+      categoriaLabel: 'Illuminotecnica esterna',
+      titolo: 'Illuminazione architetturale facciata e vialetto villa',
+      desc: 'Studio illuminotecnico per esterni con fasci radenti sulla facciata, valorizzazione del verde e linea segnapasso coordinata.',
+      luogo: 'Arcore (MB)',
+      foto: '/images/villa_esterni_notturna.jpg',
+      alt: 'Illuminazione notturna facciata villa e viale d\'accesso ad Arcore',
       anno: '2026',
     },
     {

@@ -6,7 +6,6 @@ export default function Header({ currentPath }) {
 
   const navItems = [
     { to: '/', label: 'Home' },
-    { to: '/lavori', label: 'Lavori' },
     { to: '/servizi', label: 'Servizi' },
     { to: '/contatti', label: 'Contatti' },
   ];

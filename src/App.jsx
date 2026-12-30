@@ -34,7 +34,6 @@ export default function App() {
   useEffect(() => {
     const metaTitles = {
       '/': 'Forma & Luce | Cartongesso d\'Arredo, Gole LED & Impianti Elettrici',
-      '/lavori': 'Lavori Realizzati | Forma & Luce - Cartongesso e Impianti Elettrici',
       '/servizi': 'Servizi e Opere | Cartongesso d\'Arredo & Impianti Elettrici - Forma & Luce',
       '/contatti': 'Contatti & Preventivi | Forma & Luce - Monza, Brianza e Milano',
       '/preventivo': 'Richiesta Preventivo | Forma & Luce - Cartongesso e Impianti Elettrici',
@@ -45,7 +44,6 @@ export default function App() {
 
     const metaDescriptions = {
       '/': 'Cartongesso d\'arredo, velette, gole LED a scomparsa e impianti elettrici civili certificati tra Monza, Brianza e Milano. Unico referente per struttura e luce.',
-      '/lavori': 'Fotografie di cantieri reali realizzati tra Monza, Brianza e Milano: pareti in pietra naturale, sottotetti sagomati, gole LED e tagli di luce.',
       '/servizi': 'Controsoffitti, velette, gole luminose e impianti elettrici a norma. Un unico artigiano per cartongesso e allacciamenti certificati.',
       '/contatti': 'Richiedi un sopralluogo tecnico o preventivo gratuito a Monza, Lesmo, Vimercate e Milano. Contatto diretto telefonico e WhatsApp.',
       '/preventivo': 'Compila la richiesta di preventivo guidata per opere in cartongesso, velette LED e impianti elettrici certificati tra Monza, Brianza e Milano.',

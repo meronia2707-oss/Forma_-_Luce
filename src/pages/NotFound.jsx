@@ -17,8 +17,8 @@ export default function NotFound() {
         <Link to="/" label="Home" className="btn btn--solid">
           Torna alla Home
         </Link>
-        <Link to="/lavori" label="Lavori" className="btn">
-          Vedi i lavori
+        <Link to="/preventivo" label="Preventivo" className="btn">
+          Richiedi preventivo
         </Link>
       </div>
     </div>
